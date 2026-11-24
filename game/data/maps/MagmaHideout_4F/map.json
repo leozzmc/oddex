@@ -17,7 +17,7 @@
   "object_events": [
     {
       "local_id": "LOCALID_MAGMA_HIDEOUT_4F_GROUDON",
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(ODDEX_LEGEND_LAND)",
+      "graphics_id": "OBJ_EVENT_GFX_ODDEX_LEGEND_LAND_FRONT",
       "x": 16,
       "y": 17,
       "elevation": 0,
@@ -101,7 +101,7 @@
     },
     {
       "local_id": "LOCALID_MAGMA_HIDEOUT_4F_GROUDON_SLEEPING",
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(ODDEX_LEGEND_LAND)",
+      "graphics_id": "OBJ_EVENT_GFX_ODDEX_LEGEND_LAND_ASLEEP",
       "x": 16,
       "y": 17,
       "elevation": 3,

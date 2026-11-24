@@ -17,7 +17,7 @@
   "object_events": [
     {
       "local_id": "LOCALID_SEAFLOOR_CAVERN_KYOGRE",
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(ODDEX_LEGEND_SEA)",
+      "graphics_id": "OBJ_EVENT_GFX_ODDEX_LEGEND_SEA_FRONT",
       "x": 17,
       "y": 38,
       "elevation": 3,
@@ -100,7 +100,7 @@
     },
     {
       "local_id": "LOCALID_SEAFLOOR_CAVERN_KYOGRE_SLEEPING",
-      "graphics_id": "OBJ_EVENT_GFX_SPECIES(ODDEX_LEGEND_SEA)",
+      "graphics_id": "OBJ_EVENT_GFX_ODDEX_LEGEND_SEA_ASLEEP",
       "x": 17,
       "y": 38,
       "elevation": 3,
