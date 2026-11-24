@@ -77,4 +77,4 @@ def build(k, c):
     k.rod((1.4, -0.42, -0.5), (1.5, -0.42, 0.85), 0.05, wood)
     k.torus((1.52, -0.42, 1.02), 0.2, 0.06, wood, rot=(math.radians(90), 0, 0))    # the cup, seen through
     k.torus((1.52, -0.36, 1.02), 0.2, 0.03, wooddark, rot=(math.radians(90), 0, 0))
-    return {'kind': 'beast', 'size': 0.95, 'front_az': -10, 'front_el': 6, 'side_az': -70, 'squash': (1.02, 1.02, 1.05)}
+    return {'kind': 'beast', 'size': 0.95, 'front_az': -10, 'front_el': 6, 'side_az': 70, 'squash': (1.02, 1.02, 1.05)}

@@ -74,4 +74,4 @@ def build(k, c):
     k.ellipsoid((-1.02, -0.18, -0.72), (0.13, 0.13, 0.14), gourd)
     k.ellipsoid((-1.05, -0.2, -1.0), (0.2, 0.2, 0.22), gourd)
     k.cord_holes(shell, lacquer)
-    return {'kind': 'beast', 'size': 0.92, 'front_az': -14, 'side_az': -75}
+    return {'kind': 'beast', 'size': 0.92, 'front_az': -14, 'side_az': 75}

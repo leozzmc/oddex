@@ -103,4 +103,4 @@ def build(k, c):
         k.torus((lc.x, lc.y, lc.z + dz), 0.245, 0.015, frame)
     for i, (dx, dz, r) in enumerate(((0.3, 0.42, 0.07), (0.42, 0.62, 0.09), (0.34, 0.86, 0.07))):
         k.ellipsoid((lc.x + dx, lc.y - 0.05, lc.z + dz), (r, r, r), smoke)
-    return {'kind': 'beast', 'size': 0.92, 'front_az': -14, 'front_el': 6, 'side_az': -62}
+    return {'kind': 'beast', 'size': 0.92, 'front_az': -14, 'front_el': 6, 'side_az': 62}

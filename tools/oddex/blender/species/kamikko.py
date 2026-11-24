@@ -98,4 +98,4 @@ def build(k, c):
         a = 2 * math.pi * i / 7
         k.spike((0.36 * math.cos(a), 0.02 + 0.36 * math.sin(a), -0.86), (0.44 * math.cos(a), 0.02 + 0.44 * math.sin(a), -1.1 - 0.08 * (i % 2)), 0.09, collar)
     k.rod((-0.02, -0.34, -0.6), (0.1, -0.4, -0.9), 0.035, collardark)   # the fold of the collar
-    return {'kind': 'beast', 'size': 0.74, 'front_az': -14, 'front_el': 6, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.74, 'front_az': -14, 'front_el': 6, 'side_az': 70}

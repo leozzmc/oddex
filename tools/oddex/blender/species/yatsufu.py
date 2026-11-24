@@ -98,4 +98,4 @@ def build(k, c):
     # The two great leaves rising from the shoulders like wings.
     for side in (-1, 1):
         leaf(k, (side * 0.75, 1.0, -0.2), side, 0.95, leaf_m, vein, spread=(-15, 115))
-    return {'kind': 'beast', 'size': 0.92, 'front_az': -24, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.92, 'front_az': -24, 'side_az': 70}

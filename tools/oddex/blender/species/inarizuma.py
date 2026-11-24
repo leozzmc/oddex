@@ -90,4 +90,4 @@ def build(k, c):
         k.spike(jewel, jewel + k.Vector((0, 0.05, 0.4)), 0.05, fire)
 
     k.beast_behind_mask(0.68, body, length=1.25, girth=0.4, leg=0.42, tail=tail)
-    return {'kind': 'beast', 'size': 0.86, 'front_az': -26, 'side_az': -75}
+    return {'kind': 'beast', 'size': 0.86, 'front_az': -26, 'side_az': 75}

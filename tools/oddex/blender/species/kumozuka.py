@@ -53,4 +53,4 @@ def build(k, c):
         k.rod((x, 0.1, z), (x + dx, 0.15, z + dz * 0.6), 0.02, thread)
     k.torus((0.95, 0.0, 0.85), 0.16, 0.022, thread, rot=(math.radians(70), 0, 0))
     k.rod((0.45, 0.1, 0.55), (0.85, 0.02, 0.75), 0.02, thread)
-    return {'kind': 'beast', 'size': 0.86, 'front_az': -20, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.86, 'front_az': -20, 'side_az': 70}

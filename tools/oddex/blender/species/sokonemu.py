@@ -122,4 +122,4 @@ def build(k, c):
         k.ellipsoid(at(x, z, 0.01), (0.04, 0.02, 0.04), fleck)
     for x, z in ((-0.3, -0.1), (0.42, -0.2), (0.05, 0.05)):
         k.ellipsoid((x, -0.56, z), (0.04, 0.03, 0.04), fleck)
-    return {'kind': 'beast', 'size': 0.95, 'front_az': -10, 'front_el': 6, 'side_az': -70, 'squash': (1.02, 1.02, 0.98)}
+    return {'kind': 'beast', 'size': 0.95, 'front_az': -10, 'front_el': 6, 'side_az': 70, 'squash': (1.02, 1.02, 0.98)}

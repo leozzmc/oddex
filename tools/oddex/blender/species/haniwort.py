@@ -57,4 +57,4 @@ def build(k, c):
         base = k.Vector((0.45 * math.cos(a), 0.1 + 0.45 * math.sin(a), -1.15))
         tip = k.Vector((1.0 * math.cos(a), 0.1 + 0.85 * math.sin(a), -1.25))
         k.spike(base, tip, 0.08, root)
-    return {'kind': 'beast', 'size': 0.88, 'front_az': -12, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.88, 'front_az': -12, 'side_az': 70}

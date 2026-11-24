@@ -57,4 +57,4 @@ def build(k, c):
             k.ellipsoid(at + k.Vector((0, 0.12 * i, 0.15 + 0.14 * i)), (0.14, 0.12, 0.12), moss if i == 2 else mat)
 
     k.beast_behind_mask(0.72, stone, length=1.2, girth=0.46, leg=0.36, tail=tail)
-    return {'kind': 'beast', 'size': 0.84, 'front_az': -24, 'side_az': -75}
+    return {'kind': 'beast', 'size': 0.84, 'front_az': -24, 'side_az': 75}

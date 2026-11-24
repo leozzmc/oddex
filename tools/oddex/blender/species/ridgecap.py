@@ -74,4 +74,4 @@ def build(k, c):
         k.spike((0, y, 1.55), (0, y + 0.07, 1.55 + h), 0.13, cap)
     front = k.tag(k.since(before), 'front')
     k.transform(head + front, offset=(-0.0, -0.0, -0.25), scale=1.25)   # the head is the whole body
-    return {'kind': 'head', 'size': 0.84, 'front_az': -10, 'side_az': -70, 'squash': (1.06, 1.0, 0.97)}
+    return {'kind': 'head', 'size': 0.84, 'front_az': -10, 'side_az': 70, 'squash': (1.06, 1.0, 0.97)}

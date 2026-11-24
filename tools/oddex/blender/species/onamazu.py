@@ -168,4 +168,4 @@ def build(k, c):
     for x, y, size, lean in ((-0.55, 0.7, 0.44, -14), (0.0, 0.62, 0.52, 6), (0.55, 0.72, 0.42, 16)):
         z = 0.2 + 0.72 * math.sqrt(max(0.05, 1 - (x / 0.95) ** 2)) - 0.12
         house(k, (x, y, z), size, lean, wall, roof)
-    return {'kind': 'beast', 'size': 0.94, 'front_az': -10, 'front_el': 14, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.94, 'front_az': -10, 'front_el': 14, 'side_az': 70}

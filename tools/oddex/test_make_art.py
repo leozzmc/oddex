@@ -1,4 +1,4 @@
-"""Tests for blender/make_art.py: the hand-placed pixel overlay.
+"""Tests for blender/make_art.py: the hand-placed pixel overlay, and which way the map sprites face.
 
     python3 tools/oddex/test_make_art.py
 """
@@ -39,6 +39,34 @@ class Pixels(unittest.TestCase):
             ma.apply_pixels({'front': front}, {'front': PAL}, pixels, 'TEST')
         self.assertIn('redraw the patches', str(e.exception.code))
         self.assertEqual(front.getpixel((12, 22)), 3)
+
+
+class Facing(unittest.TestCase):
+    """The game takes frames 4-5 of overworld.png as facing west and mirrors them for east. They were once
+    rendered from the creature's left, so every map sprite faced away from where it walked."""
+
+    def test_no_model_asks_for_a_side_view_from_the_left(self):
+        import glob, re
+        bad = [os.path.basename(f) for f in glob.glob(os.path.join(HERE, 'blender', 'species', '*.py'))
+               if re.search(r"'side_az'\s*:\s*-", open(f).read())]
+        self.assertEqual(bad, [])
+
+    def test_the_west_frames_face_west(self):
+        # Raijuoh: a blue mask at the front of a dark body with a tail behind, so the mask must sit left.
+        sheet_ = Image.open(os.path.join(HERE, '..', '..', 'game/graphics/pokemon/oddex/raijuoh/overworld.png'))
+        pal = sheet_.getpalette()
+        for frame in (4, 5):
+            body, mask = [], []
+            for y in range(32):
+                for x in range(32):
+                    i = sheet_.getpixel((frame * 32 + x, y))
+                    if i:
+                        body.append(x)
+                        r, _, b = pal[i * 3:i * 3 + 3]
+                        if b > r + 40:
+                            mask.append(x)
+            self.assertGreater(len(mask), 20)
+            self.assertLess(sum(mask) / len(mask), sum(body) / len(body) - 4)
 
 
 if __name__ == '__main__':

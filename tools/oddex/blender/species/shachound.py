@@ -39,4 +39,4 @@ def build(k, c):
         k.spike(at, at + k.Vector((0, 0.35, 0.35)), 0.08, mat)
 
     k.beast_behind_mask(0.7, body, length=1.3, girth=0.44, leg=0.42, tail=tail)
-    return {'kind': 'beast', 'size': 0.88, 'front_az': -24, 'side_az': -75}
+    return {'kind': 'beast', 'size': 0.88, 'front_az': -24, 'side_az': 75}

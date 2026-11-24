@@ -128,4 +128,4 @@ def build(k, c):
     # The tide it rides: a ring of water and foam under the first beads.
     k.torus((0.1, 0.1, -0.8), 0.95, 0.11, water, rot=(math.radians(22), 0, 0))
     k.torus((0.1, 0.07, -0.77), 0.95, 0.045, foam, rot=(math.radians(22), 0, 0))
-    return {'kind': 'beast', 'size': 0.94, 'front_az': -14, 'front_el': 10, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.94, 'front_az': -14, 'front_el': 10, 'side_az': 70}

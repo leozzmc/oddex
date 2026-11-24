@@ -136,4 +136,4 @@ def build(k, c):
     k.hole(shell, -0.14, -0.3, (0.12, 0.025), backing=hollow)
     k.cut(shell, k.cylinder((0.42, 0, 0), 0.42, 1.2, hollow, rot=(math.radians(90), 0, 0), segments=5))
     k.transform(k.since(before), offset=(-0.05, -0.3, 1.22), scale=1.2)
-    return {'kind': 'beast', 'size': 0.95, 'front_az': -14, 'front_el': 8, 'side_az': -70, 'squash': (1.06, 1.06, 0.9)}
+    return {'kind': 'beast', 'size': 0.95, 'front_az': -14, 'front_el': 8, 'side_az': 70, 'squash': (1.06, 1.06, 0.9)}

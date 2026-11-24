@@ -77,4 +77,4 @@ def build(k, c):
         r = 0.2 * (1 - 0.6 * t)
         k.ellipsoid(p, (r, r, r), scale_m if i % 2 else scaledark, segments=16)
     k.spike(p, (p[0] - 0.25, p[1], p[2] + 0.2), 0.08, gold)
-    return {'kind': 'beast', 'size': 0.92, 'front_az': -16, 'front_el': 10, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.92, 'front_az': -16, 'front_el': 10, 'side_az': 70}

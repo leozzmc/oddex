@@ -93,4 +93,4 @@ def build(k, c):
     k.spike((p.x + 0.09, p.y - 0.11, p.z + 0.07), (p.x + 0.1, p.y - 0.11, p.z + 0.17), 0.025, flame)
     front = k.tag(k.since(before), 'front')
     k.transform(head + front, offset=(-0.0, -0.0, -0.39), scale=1.3)   # the head is the whole body
-    return {'kind': 'head', 'size': 0.84, 'front_az': -10, 'side_az': -70, 'squash': (1.04, 1.04, 0.96)}
+    return {'kind': 'head', 'size': 0.84, 'front_az': -10, 'side_az': 70, 'squash': (1.04, 1.04, 0.96)}

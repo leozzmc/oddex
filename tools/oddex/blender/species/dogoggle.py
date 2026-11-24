@@ -93,4 +93,4 @@ def build(k, c):
             end = palm + k.Vector((side * dx, -0.3, dz))
             k.spike(base, end, r, claw)
             k.spike(base.lerp(end, 0.7), end + (end - base).normalized() * 0.05, r * 0.45, tip)
-    return {'kind': 'beast', 'size': 0.88, 'front_az': -20, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.88, 'front_az': -20, 'side_az': 70}

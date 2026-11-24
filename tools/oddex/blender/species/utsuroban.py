@@ -109,4 +109,4 @@ def build(k, c):
         a = math.radians(side * 56 - 90)
         for dx in (-0.07, 0.07):
             k.ellipsoid((1.06 * math.cos(a) + dx * math.sin(-a), 1.06 * math.sin(a) + dx * math.cos(a), 0.54), (0.045, 0.04, 0.05), eye)
-    return {'kind': 'beast', 'size': 0.95, 'front_az': -8, 'front_el': 2, 'side_az': -70, 'squash': (1.05, 1.05, 0.96)}
+    return {'kind': 'beast', 'size': 0.95, 'front_az': -8, 'front_el': 2, 'side_az': 70, 'squash': (1.05, 1.05, 0.96)}

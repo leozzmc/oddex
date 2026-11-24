@@ -97,10 +97,15 @@ maskkit.show_front_only(scene, not is_mask)
 maskkit.shoot(scene, str(out / 'back.png'), azimuth=back_az, elevation=14, size=size)
 # The overworld views share the scale the largest of them needs, or the creature changes size
 # (and look: a big mask from the front, a small body from the side) as it turns.
+# side_az is how far round to the creature's right the camera stands for the side view. It has to be
+# positive: the game takes that frame as facing west and mirrors it for east, and from the creature's
+# left (a negative angle) every map sprite walked backwards.
 # ODDEX_OW_RES / ODDEX_SIDE_AZ: the 64px scene sprites (tools/oddex/scene_art.py) want these views larger
 # and less side-on than the 32px map sprites.
 ow_res = int(os.environ.get('ODDEX_OW_RES', 128))
-side_az = float(os.environ.get('ODDEX_SIDE_AZ', opts.get('side_az', -60)))
+side_az = float(os.environ.get('ODDEX_SIDE_AZ', opts.get('side_az', 60)))
+if side_az <= 0:
+    raise ValueError(f'{module_name}: side_az must be positive (the side view faces west), got {side_az}')
 ow = (('ow_back', 180, not is_mask), ('ow_front', 0, True), ('ow_side', side_az, True))
 spans = []
 for _, az, front_only in ow:

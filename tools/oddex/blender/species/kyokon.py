@@ -68,4 +68,4 @@ def build(k, c):
         k.ellipsoid(at + k.Vector((0, 0.58, 0.42)), (0.12, 0.14, 0.12), tailtip)
 
     k.beast_behind_mask(0.7, body, length=1.25, girth=0.4, leg=0.4, tail=tail)
-    return {'kind': 'beast', 'size': 0.86, 'front_az': -26, 'side_az': -75}
+    return {'kind': 'beast', 'size': 0.86, 'front_az': -26, 'side_az': 75}

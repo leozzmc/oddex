@@ -84,4 +84,4 @@ def build(k, c):
         k.torus((x, -0.45, z), 0.09, 0.02, pattern, rot=(math.pi / 2, math.radians(tilt), 0))
     for side in (-1, 1):   # hands at the edges of the plates
         k.ellipsoid((side * 0.36, -0.45, -0.4), (0.07, 0.06, 0.08), face_m)
-    return {'kind': 'beast', 'size': 0.88, 'front_az': -14, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.88, 'front_az': -14, 'side_az': 70}

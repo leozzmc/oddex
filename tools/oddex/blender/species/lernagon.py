@@ -97,4 +97,4 @@ def build(k, c):
         for i in range(5):
             t = i / 4
             k.ellipsoid((side * (0.9 + 0.5 * t), 0.9 + 0.2 * t, -0.9 + 0.5 * t * t), (0.2 - 0.14 * t,) * 3, scale, segments=12)
-    return {'kind': 'beast', 'size': 0.96, 'front_az': -8, 'front_el': 8, 'side_az': -70, 'squash': (1.04, 1.04, 0.96)}
+    return {'kind': 'beast', 'size': 0.96, 'front_az': -8, 'front_el': 8, 'side_az': 70, 'squash': (1.04, 1.04, 0.96)}

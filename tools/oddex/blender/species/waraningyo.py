@@ -101,4 +101,4 @@ def build(k, c):
         k.cylinder((top.x, top.y, top.z + 0.16), 0.09, 0.32, candle)
         k.ellipsoid((top.x, top.y, top.z + 0.5), (0.13, 0.13, 0.24), flame)
         k.ellipsoid((top.x, top.y, top.z + 0.45), (0.065, 0.065, 0.12), flamecore)
-    return {'kind': 'beast', 'size': 0.95, 'front_az': -12, 'front_el': 6, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.95, 'front_az': -12, 'front_el': 6, 'side_az': 70}

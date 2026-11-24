@@ -83,4 +83,4 @@ def build(k, c):
             strand(k, [(side * 0.4, 0.1, 0.7), (side * (dx + 0.1), dy, 1.25 - 0.15 * j), (side * dx, dy, ground)], r, 0.04, hair)
     for x in (-0.2, 0, 0.2):   # the fall down its back
         k.ellipsoid((x, 0.42, -0.1), (0.14, 0.1, 0.85), hair)
-    return {'kind': 'beast', 'size': 0.92, 'front_az': -14, 'front_el': 6, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.92, 'front_az': -14, 'front_el': 6, 'side_az': 70}

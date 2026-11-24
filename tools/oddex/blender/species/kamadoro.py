@@ -42,4 +42,4 @@ def build(k, c):
     before = k.snapshot()
     _base['face'](k, c, 1.15)
     k.transform(k.since(before), offset=(0, -0.05, 0.12))
-    return {'kind': 'beast', 'size': 0.9, 'front_az': -24, 'side_az': -75}
+    return {'kind': 'beast', 'size': 0.9, 'front_az': -24, 'side_az': 75}

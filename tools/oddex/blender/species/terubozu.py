@@ -56,4 +56,4 @@ def build(k, c):
         k.rod(a, b, 0.05, ink)
         if n:
             k.rod(k.Vector((b.x, -0.26, -0.08)), k.Vector((b.x * 1.6 + 0.02, -0.6, -0.6)), 0.045, ink)
-    return {'kind': 'beast', 'size': 0.8, 'front_az': -12, 'front_el': 6, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.8, 'front_az': -12, 'front_el': 6, 'side_az': 70}

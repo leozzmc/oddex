@@ -91,4 +91,4 @@ def build(k, c):
         t = i / 5
         a = math.radians(200 - 150 * t)
         k.ellipsoid((0.62 + 0.4 * math.cos(a), -0.3, 0.55 + 0.34 * math.sin(a) - 0.6 * t), (0.13 - 0.06 * t,) * 3, scale if i % 2 else scaledark, segments=12)
-    return {'kind': 'beast', 'size': 0.95, 'front_az': -10, 'front_el': 6, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.95, 'front_az': -10, 'front_el': 6, 'side_az': 70}

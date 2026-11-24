@@ -98,4 +98,4 @@ def build(k, c):
     k.front_only(k.ellipsoid(k.on_face(shell, 0, -0.36, lift=0.015), (0.08, 0.02, 0.035), lip))
     k.front_only(k.ellipsoid(k.on_face(shell, 0, 0.58, lift=0.03), (0.34, 0.07, 0.16), hair))   # the fringe, cut level
     k.transform(k.since(before), offset=(0, -0.2, 0.9 + U), scale=0.86)
-    return {'kind': 'beast', 'size': 0.96, 'front_az': -8, 'front_el': 6, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.96, 'front_az': -8, 'front_el': 6, 'side_az': 70}

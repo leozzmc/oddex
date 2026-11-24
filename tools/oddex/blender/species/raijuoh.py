@@ -51,4 +51,4 @@ def build(k, c):
             k.rod(a, b, 0.07, bolt)
 
     k.beast_behind_mask(0.74, body, length=1.45, girth=0.48, leg=0.48, tail=tail)
-    return {'kind': 'beast', 'size': 0.9, 'front_az': -24, 'side_az': -75}
+    return {'kind': 'beast', 'size': 0.9, 'front_az': -24, 'side_az': 75}

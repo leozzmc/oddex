@@ -104,4 +104,4 @@ def build(k, c):
     for side in (-1, 0, 1):
         k.spike((side * 0.12, 0.2, -2.2), (side * 0.3, 0.2, -2.42), 0.035, bulb)
     k.cord_holes(shell, lacquer)
-    return {'kind': 'beast', 'size': 0.9, 'front_az': -12, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.9, 'front_az': -12, 'side_az': 70}

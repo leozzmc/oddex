@@ -88,4 +88,4 @@ def build(k, c):
         k.ellipsoid(q, (0.16, 0.05, 0.07), leaf, rot=(0, math.radians(tilt), ang))
     front = k.tag(k.since(before), 'front')
     k.transform(head + front, offset=(-0.0, -0.0, -0.25), scale=1.25)   # the head is the whole body
-    return {'kind': 'head', 'size': 0.84, 'front_az': -10, 'side_az': -70, 'squash': (1.0, 1.0, 1.06)}
+    return {'kind': 'head', 'size': 0.84, 'front_az': -10, 'side_az': 70, 'squash': (1.0, 1.0, 1.06)}

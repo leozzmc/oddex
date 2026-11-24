@@ -128,4 +128,4 @@ def build(k, c):
     for z, s in ((-0.6, 0.15), (0.3, 0.17), (0.95, 0.14)):
         k.ellipsoid((-1.07, 0.0, z), (s, s, s * 1.5), ice)
     k.ellipsoid((-1.1, 0.0, -1.6), (0.24, 0.24, 0.08), snow)
-    return {'kind': 'beast', 'size': 0.95, 'front_az': -16, 'front_el': 8, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.95, 'front_az': -16, 'front_el': 8, 'side_az': 70}

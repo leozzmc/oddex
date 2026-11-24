@@ -93,4 +93,4 @@ def build(k, c):
         for a, b, r in zip(pts[:4], pts[1:5], (0.14, 0.12, 0.09, 0.06)):
             up = k.Vector((dx * 0.7, 0.08, 0.34))
             k.rod(a + up, b + up * 0.8, r, hair)
-    return {'kind': 'beast', 'size': 0.95, 'front_az': -12, 'front_el': 10, 'side_az': -70}
+    return {'kind': 'beast', 'size': 0.95, 'front_az': -12, 'front_el': 10, 'side_az': 70}

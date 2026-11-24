@@ -17,7 +17,7 @@ python3 tools/oddex/gen_species.py          # 由新圖算出大小、Y 位移�
   - 面具:`mask_shell()` 是有厚度的外殼(背面看得到內側)、`on_face()`/`bump()`/`hole()`、`glare_eyes()`(深眼窩、大金眼、黑瞳孔)、`brows()`(眉頭往中間皺起)、`fanged_mouth()`(口腔、牙齦、一顆一顆的牙、獠牙)、`wrinkles()`、`cord_holes()`/`cord()`。貼在臉上的部件用 `front_only()` 標記,拍背面時會隱藏,因為面具的內側只有漆面。
   - 四腳獸:`beast_behind_mask()` 把一隻小獸放在原點面具的後方。
   - 其他:`spike()`/`rod()`/`ellipsoid()`/`torus()`、`snapshot()`/`since()`/`transform()`(整組旋轉或移動)、`set_light()`。
-- `species/<model>.py`:每隻一個檔(`[graphics] model`,預設是 id 的小寫),定義 `NORMAL`、`SHINY` 配色表和 `build(kit, palette)`。回傳值可以設定 `kind`(`mask` 或 `beast`)、`size`、`front_az`、`front_el`、`side_az`、`squash`。
+- `species/<model>.py`:每隻一個檔(`[graphics] model`,預設是 id 的小寫),定義 `NORMAL`、`SHINY` 配色表和 `build(kit, palette)`。回傳值可以設定 `kind`(`mask` 或 `beast`)、`size`、`front_az`、`front_el`、`side_az`、`squash`。`side_az` 是側面幀時相機繞到角色**右側**幾度(預設 60),一定要是正值:遊戲把那一幀當成朝西,朝東是鏡射出來的;負值會讓地圖上的角色倒著走(`render_species.py` 會擋,`test_make_art.py` 檢查模型檔和產生出來的圖)。
 - `render_species.py`:Blender 的進入點,建模後渲染 front、front2(壓扁的第二幀)、back、ow_front、ow_back、ow_side。
 - `make_art.py`:系統 Python 的進入點,負責上面說的後處理和寫檔。
 

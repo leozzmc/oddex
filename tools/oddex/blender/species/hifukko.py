@@ -102,4 +102,4 @@ def build(k, c):
     k.beast_behind_mask(0.72, clay, length=0.9, girth=0.4, leg=0.28)
     # The brazier rides high on its back, over its right shoulder, so it is a shape of its own.
     brazier(k, c, (0.72, 0.65, 0.78), 0.42)
-    return {'kind': 'beast', 'size': 0.88, 'front_az': -10, 'side_az': -75}
+    return {'kind': 'beast', 'size': 0.88, 'front_az': -10, 'side_az': 75}

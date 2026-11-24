@@ -91,4 +91,4 @@ def build(k, c):
     for side in (-1, 1):
         k.front_only(k.spike(base + k.Vector((0, -0.36, -0.2)), base + k.Vector((side * 0.1, -0.55, -0.3)), 0.025, tongue))
     k.cord_holes(shell, lacquer)
-    return {'kind': 'beast', 'size': 0.86, 'front_az': -22, 'side_az': -75}
+    return {'kind': 'beast', 'size': 0.86, 'front_az': -22, 'side_az': 75}
