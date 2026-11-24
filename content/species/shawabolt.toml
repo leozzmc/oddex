@@ -40,6 +40,10 @@ egg = []
 
 
 [graphics]
+# The battle sprites here are older than the current make_art pipeline and are the approved ones: a rerun of
+# make_art.py draws them differently. After a rerun keep only overworld.png and overworld_*.pal and restore the
+# rest (git checkout -- game/graphics/pokemon/oddex/shawabolt/ for everything but those three; make_art has no
+# overworld-only option).
 dir = "graphics/pokemon/oddex/shawabolt"   # rendered by tools/oddex/blender/make_art.py
 front_anim = "V_SQUISH_AND_BOUNCE"
 front_frames = [[0, 6], [1, 15], [0, 6], [1, 15], [0, 3]]

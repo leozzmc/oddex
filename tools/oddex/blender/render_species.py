@@ -6,9 +6,12 @@ $BLENDER -b --factory-startup -P tools/oddex/blender/render_species.py -- <modul
 palette is the species' NORMAL or SHINY colour table and the dict may set:
   kind     "mask" (back view looks into the lacquered inside), "beast" (rear of the body) or
            "head" (an unmasked head-only character: back of the head)
-  front_az azimuth of the front view (default -22; negative turns the face to the viewer's left)
+  front_az azimuth of the front view (default -22). Positive is round to the creature's right, so the face
+           turns to the viewer's left, toward the player in battle; negative turns it to the viewer's right.
+           The sprites approved so far are negative and stay; new models use a positive angle
+           (docs/ART_GUIDELINES.md)
   front_el elevation of the front view in degrees (default 8)
-  side_az  azimuth of the overworld side view (default -60)
+  side_az  azimuth of the overworld side view, round to the creature's right (default 60; must be positive)
   squash   (sx, sy, sz) scale for the second front animation frame
 Writes front.png, front2.png, back.png, ow_front.png, ow_back.png, ow_side.png into out_dir.
 """
