@@ -313,7 +313,9 @@ def live_push_objects(ss, mp):
     bs = frozenset(live.get(k, xy) for k, xy in boulders.items())
     rs = frozenset(live.get(k, xy) for k, xy in rocks.items() if k in live or not near(xy))
     known = set(boulders) | set(rocks) | {255}
-    return bs, rs, others | {xy for k, xy in live.items() if k not in known}
+    # The others stand where they are now: a trainer that walked up to the player has left its map.json tile.
+    moved = {(o["x"], o["y"]) for i, o in enumerate(G["load"](mp)["json"]["object_events"]) if i + 1 in live and i + 1 not in known}
+    return bs, rs, (others - moved) | {xy for k, xy in live.items() if k not in known}
 
 
 # Arrow-tile puzzles (src/rotating_tile_puzzle.c): stepping on a floor switch moves every object that
@@ -414,6 +416,31 @@ DIVE_CMDS = {"DIVE": ["wait 2", "press A 2 120", "press A 2 60"], "EMERGE": ["wa
              "WAIT": ["wait 8"]}  # WAIT: carried by a current, one tile at a time
 
 
+def with_elevation(nb):
+    """Wrap a (map, x, y) neighbor function into one on (map, x, y, elevation) that follows the game's rules
+    (ObjectEventUpdateElevation, IsElevationMismatchAt): elevation 0 and 15 tiles take anyone, 15 (a bridge)
+    and the tile after it keep the walker's elevation, any other tile must match it. Warps, ledges, currents
+    and dives are not checked; water and its shore are left to Surf."""
+    def neighbors(cur):
+        mp, x, y, h = cur
+        e1, b1 = G["cell"](G["load"](mp), x, y)[1:]
+        for d, (mp2, x2, y2) in nb((mp, x, y)):
+            e2, b2 = G["cell"](G["load"](mp2), x2, y2)[1:]
+            plain = d in DIRS and mp2 == mp and abs(x2 - x) + abs(y2 - y) == 1
+            wet = G["is_water"](b1) or G["is_water"](b2)
+            if plain and not wet and h and e2 not in (0, 15, h):
+                continue
+            yield d, (mp2, x2, y2, h if plain and not wet and 15 in (e1, e2) else e2)
+    return neighbors
+
+
+def elevation(ss):
+    """The player's ObjectEvent.currentElevation (low nibble of byte 11)."""
+    st = W["state"](ss)
+    obj = SYMS["gObjectEvents"] + 36 * W["read"](st, SYMS["gPlayerAvatar"] + 5, "<B")[0]
+    return W["read"](st, obj + 11, "<B")[0] & 15
+
+
 def surfing(ss):
     """gPlayerAvatar.flags has PLAYER_AVATAR_FLAG_SURFING (1 << 3)."""
     return bool(W["read"](W["state"](ss), SYMS["gPlayerAvatar"], "<B")[0] & 8)
@@ -463,7 +490,12 @@ def main():
                 dirs = bfs((mp, x, y, objs), lambda st_: st_[:3] == goal, puzzle_neighbors(mp, objs))
             else:
                 nb = live_neighbors(ss, avoid) if live else warp_neighbors(floors, surf, dive)
-                dirs = bfs((mp, x, y), goal, lambda cur: ((d, n) for d, n in nb(cur) if n not in blocked))
+                if live:
+                    dirs = bfs((mp, x, y), goal, lambda cur: ((d, n) for d, n in nb(cur) if n not in blocked))
+                else:
+                    nb = with_elevation(nb)
+                    dirs = bfs((mp, x, y, elevation(ss)), lambda st_: st_[:3] == goal,
+                               lambda cur: ((d, n) for d, n in nb(cur) if n[:3] not in blocked))
             if not dirs:
                 if not cmds:
                     raise SystemExit(f"no path {(mp, x, y)} -> {goal}")

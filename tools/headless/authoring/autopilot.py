@@ -178,10 +178,14 @@ def best_move(st):
     info, chart = move_info(), type_chart()
     names = W["move_names"]()
     foe_moves = {names.get(m) for m in W["read"](st, base + BATTLE_MON + 12, "<4H")}
+    # volatiles.disabledMove: choosing a move under Disable only prints "is disabled!" and asks again, forever.
+    # shortcut: the bit position (u32 at +0x68, bits 11-20) is read off CheckMoveLimitations' decompilation;
+    # re-derive it (tools/oddex/ghidra_decompile.sh CheckMoveLimitations) when struct Volatiles changes.
+    disabled = (W["read"](st, base + 0x68, "<I")[0] >> 11) & 0x3FF
     scored = []
     for i, (m, p) in enumerate(zip(moves, pp)):
         power, t, special = info.get(m, (0, 0, False))
-        if m and p and power > 0:
+        if m and p and power > 0 and m != disabled:
             eff = 1.0
             for d in foe:
                 eff *= chart[t][d]
