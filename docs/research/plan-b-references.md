@@ -1238,3 +1238,16 @@ Fly 的地圖游標：Route 125 → Mossdeep 是下 1；Route 127 → Mossdeep �
   - 需要 David 決定的：四天王和 Wallace 要不要套用「主力 ≥ 1/3、無人倒下」的標準；要不要先練第二隻（之前提過的 Magaryu）。我的建議是先照現況錄一次看實際結果，再決定要不要練。
 - 殿堂之後是片尾，然後回到 Littleroot。回歸腳本停在哪裡（殿堂、片尾結束、還是回到家）也要決定；片尾很長，但它是原版角色最可能殘留、工具又看不到的地方，建議至少跑完一次。
 
+### 14.4 套用（接在 Mark 的 League 批次之後，develop eb560aaf）
+
+- David 的決定（2026-11-25）：
+  - 四天王四場和 Wallace 各自要符合「打完主力 ≥ 1/3、沒有人倒下」，可以用道具（Full Restore、Revive、Hyper Potion）。先照現況錄一次；真的打不過，再決定要不要練第二隻。
+  - `to_league` 跑完片尾，停在回到標題或繼續畫面；殿堂入口拍一張，片尾裡至少拍一張有角色的畫面。片尾列出的角色有原版或 `SPECIES_NONE` 要回報。
+  - 不教 Flash，截圖不拍在暗的地方。
+- `apply_replacements.py --scope league`：71 隻訓練家的角色、164 格野生資料。套用後 `check_species_refs.py --scope league` 是 0。
+- 手改（`trainers.party`）：
+  - Wallace：Wailord 的位置（表上會變成 Kumoryu）改成 Magaryu，Tentacruel 的位置（Jatai）改成 Umibozu。
+  - 四天王和 Wallace 的招式照 balance.md「定案的隊伍和招式」，換了 38 招；換完這 26 隻的招式全部學得到。
+- Wally：Victory Road 的 Gardevoir 那一格變成 Hannyagon，和 Mauville 的 Omotelle 是同一條進化線（Omotelle → Deigloom → Hannyagon），接得上。
+- 一般訓練家和 Wally 還有 25 招是新角色學不到的（遊戲不會因此出錯，只是不合理），清單交給 Mark 定替代招式：John & Jay 4 招、Katelynn 5 招、Quincy 4 招、Mitchell 5 招、Dianne 1 招、Wally 6 招。
+
