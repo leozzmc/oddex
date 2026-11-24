@@ -6055,16 +6055,16 @@ Mandaloka
 Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Attract
-- Ice Beam
-- Thunderbolt
+- Mud Shot
+- Hyper Voice
 - Flamethrower
 
 Ichimai
 Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Skill Swap
+- Spite
 - Protect
-- Will O Wisp
+- Thunder Wave
 - Toxic
 
 === TRAINER_KATELYNN ===
@@ -6080,18 +6080,18 @@ AI: Basic Trainer
 Hannyagon
 Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Skill Swap
+- Scary Face
 - Psychic
-- Thunderbolt
+- Shadow Ball
 - Calm Mind
 
 Mandaloka
 Level: 43
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Earthquake
-- Shadow Ball
-- Aerial Ace
-- Brick Break
+- Fire Spin
+- Strength
+- Rock Smash
 
 === TRAINER_JAYLEN ===
 Name: JAYLEN
@@ -7625,7 +7625,7 @@ Kagurai
 Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Thunderbolt
-- Earthquake
+- Flash Cannon
 
 === TRAINER_JANI ===
 Name: JANI
@@ -9475,10 +9475,10 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 Mandaring
 Level: 43
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Sing
-- Assist
-- Charm
-- Feint Attack
+- Hyper Voice
+- Sand Attack
+- Growl
+- Bulldoze
 
 Higanmen
 Level: 44
@@ -9494,7 +9494,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Supersonic
 - Thunderbolt
 - Tri Attack
-- Screech
+- Metal Sound
 
 Hannyagon
 Level: 45
@@ -9502,7 +9502,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 - Double Team
 - Calm Mind
 - Psychic
-- Future Sight
+- Shadow Ball
 
 === TRAINER_BRENDAN_ROUTE_103_MUDKIP ===
 Name: BRENDAN
@@ -9892,7 +9892,7 @@ AI: Basic Trainer
 Iwadusk
 Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Explosion
+- Rock Slide
 - Reflect
 - Light Screen
 - Psychic
@@ -9900,10 +9900,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Iwadawn
 Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Explosion
-- Reflect
-- Light Screen
-- Shadow Ball
+- Power Gem
+- Harden
+- Calm Mind
+- Dazzling Gleam
 
 === TRAINER_ISAAC_2 ===
 Name: ISAAC
@@ -12679,17 +12679,17 @@ Yokozunat
 Level: 39
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Psychic
-- Fire Punch
-- Psych Up
+- Brick Break
+- Silver Wind
 - Protect
 
 Yokozunat
 Level: 39
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Focus Punch
+- Superpower
 - Rock Tomb
 - Rest
-- Belly Drum
+- Bulk Up
 
 === TRAINER_JOHN_AND_JAY_2 ===
 Name: JOHN & JAY

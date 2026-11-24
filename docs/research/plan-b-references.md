@@ -1249,5 +1249,5 @@ Fly 的地圖游標：Route 125 → Mossdeep 是下 1；Route 127 → Mossdeep �
   - Wallace：Wailord 的位置（表上會變成 Kumoryu）改成 Magaryu，Tentacruel 的位置（Jatai）改成 Umibozu。
   - 四天王和 Wallace 的招式照 balance.md「定案的隊伍和招式」，換了 38 招；換完這 26 隻的招式全部學得到。
 - Wally：Victory Road 的 Gardevoir 那一格變成 Hannyagon，和 Mauville 的 Omotelle 是同一條進化線（Omotelle → Deigloom → Hannyagon），接得上。
-- 一般訓練家和 Wally 還有 25 招是新角色學不到的（遊戲不會因此出錯，只是不合理），清單交給 Mark 定替代招式：John & Jay 4 招、Katelynn 5 招、Quincy 4 招、Mitchell 5 招、Dianne 1 招、Wally 6 招。
+- 一般訓練家和 Wally 原本還有 25 招是新角色學不到的（遊戲不會因此出錯，只是不合理）：John & Jay 4 招、Katelynn 5 招、Quincy 4 招、Mitchell 5 招、Dianne 1 招、Wally 6 招。Mark 定了替代招式（2026-11-25，記錄在 balance.md），已經改完，範圍內 24 名訓練家的招式全部學得到。再戰版（`JOHN_AND_JAY_2`–`5`、`WALLY_VR_2`–`5`）不在這個範圍，角色還是原版，等破關後的範圍再套同一組。
 
