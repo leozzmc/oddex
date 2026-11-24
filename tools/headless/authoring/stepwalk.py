@@ -313,9 +313,14 @@ def live_push_objects(ss, mp):
     bs = frozenset(live.get(k, xy) for k, xy in boulders.items())
     rs = frozenset(live.get(k, xy) for k, xy in rocks.items() if k in live or not near(xy))
     known = set(boulders) | set(rocks) | {255}
-    # The others stand where they are now: a trainer that walked up to the player has left its map.json tile.
-    moved = {(o["x"], o["y"]) for i, o in enumerate(G["load"](mp)["json"]["object_events"]) if i + 1 in live and i + 1 not in known}
-    return bs, rs, (others - moved) | {xy for k, xy in live.items() if k not in known}
+    return bs, rs, standing(G["load"](mp)["json"]["object_events"], others, live, known)
+
+
+def standing(objects, others, live, known):
+    """Tiles of the objects that are neither boulders nor rocks: where the active ones stand now (a trainer
+    that walked up to the player has left its map.json tile), map.json's for the rest."""
+    moved = {(o["x"], o["y"]) for i, o in enumerate(objects) if i + 1 in live and i + 1 not in known}
+    return (others - moved) | {xy for k, xy in live.items() if k not in known}
 
 
 # Arrow-tile puzzles (src/rotating_tile_puzzle.c): stepping on a floor switch moves every object that

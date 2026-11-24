@@ -164,6 +164,11 @@ def battle_stat(st, battler, offset, stage_index):
     return value * (2 + max(stage, 0)) / (2 + max(-stage, 0))
 
 
+def disabled_move(word):
+    """volatiles.disabledMove from the u32 at BattlePokemon +0x68 (bits 11-20)."""
+    return (word >> 11) & 0x3FF
+
+
 def best_move(st):
     """Slot of the move with the highest power x type effectiveness x STAB x attack/defense ratio
     (Attack against Defense for physical moves, Sp. Atk against Sp. Def for special ones, stat
@@ -181,7 +186,7 @@ def best_move(st):
     # volatiles.disabledMove: choosing a move under Disable only prints "is disabled!" and asks again, forever.
     # shortcut: the bit position (u32 at +0x68, bits 11-20) is read off CheckMoveLimitations' decompilation;
     # re-derive it (tools/oddex/ghidra_decompile.sh CheckMoveLimitations) when struct Volatiles changes.
-    disabled = (W["read"](st, base + 0x68, "<I")[0] >> 11) & 0x3FF
+    disabled = disabled_move(W["read"](st, base + 0x68, "<I")[0])
     scored = []
     for i, (m, p) in enumerate(zip(moves, pp)):
         power, t, special = info.get(m, (0, 0, False))

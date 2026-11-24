@@ -116,6 +116,21 @@ class StepwalkTest(unittest.TestCase):
         self.assertIsNone(S["bfs"](("SlateportCity_Harbor", 8, 13), ("SlateportCity", 28, 13), S["warp_neighbors"](maps)))
 
 
+class ElevationTest(unittest.TestCase):
+    def test_under_a_bridge_is_not_on_it(self):
+        # Victory Road 1F: the bridge at (14..16, 34) joins the elevation 4 ledges; the floor under it is 3.
+        nb = S["with_elevation"](S["warp_neighbors"]({"VictoryRoad_1F"}))
+        vr = "VictoryRoad_1F"
+        self.assertIn(("DOWN", (vr, 15, 34, 3)), list(nb((vr, 15, 33, 3))))      # walking under keeps 3
+        self.assertNotIn((vr, 13, 34), [n[:3] for _, n in nb((vr, 14, 34, 3))])  # no stepping up onto the ledge
+        self.assertIn(("LEFT", (vr, 13, 34, 4)), list(nb((vr, 14, 34, 4))))      # on the bridge, the ledge is level
+
+    def test_a_trainer_that_walked_over_frees_its_tile(self):
+        objects = [{"x": 14, "y": 20}, {"x": 5, "y": 21}]
+        self.assertEqual(S["standing"](objects, {(14, 20), (5, 21)}, {1: (15, 20), 255: (16, 20)}, {255}),
+                         {(15, 20), (5, 21)})
+
+
 class StageReachTest(unittest.TestCase):
     def test_surf_opens_the_sea(self):
         import subprocess
@@ -146,6 +161,11 @@ class AutopilotTest(unittest.TestCase):
         self.assertLess(G["reflect_factor"](False, {"COUNTER", "YAWN"}), 1)
         self.assertEqual(G["reflect_factor"](True, {"COUNTER", "YAWN"}), 1)
         self.assertLess(G["reflect_factor"](True, {"MIRROR_COAT"}), 1)
+
+    def test_disabled_move_bits(self):
+        # Measured in Victory Road: Wood Hammer (452) under Disable, other volatile bits around it set.
+        self.assertEqual(G["disabled_move"]((452 << 11) | 0x7FF | (1 << 21)), 452)
+        self.assertEqual(G["disabled_move"](0x7FF), 0)
 
     def test_partner_battle_menu_positions(self):
         self.assertEqual([G["menu_slot"](i, False) for i in range(3)], [0, 1, 2])
