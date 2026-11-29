@@ -1173,6 +1173,10 @@ Fly 的地圖游標（每格一次方向鍵）：Mt. Pyre 山頂 → Lavaridge �
 
 - Steven 雙打不套用這條標準（David，2026-11-24）：回歸路線幾乎只用一隻在打，跟一般玩家的平衡不同；三隻上場、確定能贏就好。只派主力上場會輸（主力倒下就算輸）。
 - Tate & Liza 比照 Steven（David，2026-11-29）：雙打、第二格隊友等級明顯偏低的場次，「沒有人倒下」不適用，標準是主力從頭到尾沒倒下、結束時 ≥ 1/3，第二格的隊友倒下不算。理由：要全員站著只能靠戰鬥中用 Revive 輪替到最後一回合，那是靠亂數，版面一動又會壞。之後的單打（Archie、Juan）照原標準；再遇到要豁免的場次先問 David。
+- Glacia 只看主力（David，2026-11-29）：主力從頭到尾不能倒下、打完 ≥ 1/3；隊友可以輪流上場擋招，倒下不算。原因是錄製路線只靠一隻主力，真正的玩家會帶一整隊，為這一場多錄一大段（換石頭、練等）維護成本太高；也不調平衡，草系主力對冰系本來就是原版的難度。數字（`damage_calc.py`）：
+  - 主力 Grinarbor Lv57（HP 169）每隻 Yukijoro 都要兩下 Wood Hammer（每下約 38 的反作用力），對面一下是 120–159（Yukijoro Lv53 的 Blizzard 165–195），喝一瓶 Hyper Potion 補 120 剛好被打回來。實測：打倒 3 隻後剩 67/169，倒在第 4 隻。
+  - 不練等的 Karabeki Lv42–44（HP 112–117，比 Glacia 每一隻都慢）：Ice Beam 144–184、Blizzard 147–240，還沒出手就倒；它的 Iron Head 對 Yukijoro 也要兩下。所以沒有實測。
+  - 進化後的 Daibeki Lv50 算得過，但 Leaf Stone 只有 Route 124 的尋寶人用 Green Shard 換，不在路線上。
 - Juan：戰鬥中主力低於 60% 時喝一瓶 Hyper Potion（只喝了一瓶）。不喝的話贏是贏，但結束時只剩 24/152。Wood Hammer 的反作用力佔了損血的大半。David 接受這個做法（2026-11-24）：標準的目的是留餘裕，玩家本來就會喝藥，所以不用另外練一隻 Magaryu。
 - 沒有練第二隻：隊伍是滿的（主力、Haniwort、Terubozu，加上 Strength／Surf、Fly、Dive 三隻 HM 載具）。
 
@@ -1292,4 +1296,50 @@ Fly 的地圖游標：Route 125 → Mossdeep 是下 1；Route 127 → Mossdeep �
   - 四天王和 Wallace 的招式照 balance.md「定案的隊伍和招式」，換了 38 招；換完這 26 隻的招式全部學得到。
 - Wally：Victory Road 的 Gardevoir 那一格變成 Hannyagon，和 Mauville 的 Omotelle 是同一條進化線（Omotelle → Deigloom → Hannyagon），接得上。
 - 一般訓練家和 Wally 原本還有 25 招是新角色學不到的（遊戲不會因此出錯，只是不合理）：John & Jay 4 招、Katelynn 5 招、Quincy 4 招、Mitchell 5 招、Dianne 1 招、Wally 6 招。Mark 定了替代招式（2026-11-25，記錄在 balance.md），已經改完，範圍內 24 名訓練家的招式全部學得到。再戰版（`JOHN_AND_JAY_2`–`5`、`WALLY_VR_2`–`5`）不在這個範圍，角色還是原版，等破關後的範圍再套同一組。
+
+### 14.5 `to_league`（2026-11-29，接在 `to_sootopolis` 後面，develop 0cfd73b8 的 ROM）
+
+路線：出 Sootopolis 道館（踩破薄冰掉到 B1F，從梯子回門口）→ HM07 教給 Shojobob（蓋掉 Disarming Voice）→ Fly 到 Mossdeep → Route 127、128 → Ever Grande 的瀑布 → 寶可夢中心 → Victory Road → 聯盟（櫃台回血、20 瓶 Hyper Potion、5 個 Revive）→ Sidney → Phoebe → Glacia → Drake → Wallace → 殿堂 → 片尾 → 遊戲自己重置 → 標題 → CONTINUE 選單。
+
+頭目戰結束時的 HP：
+
+| 對戰 | 結束時 | 戰鬥中的藥 | 標準 |
+| --- | --- | --- | --- |
+| Wally（Victory Road） | 主力 Lv53 115/157，沒有人倒下 | 0 | 符合 |
+| Sidney | Lv56 147/166，沒有人倒下 | 2 | 符合 |
+| Phoebe | Lv57 151/169，沒有人倒下 | 2 | 符合 |
+| Glacia | 主力 Lv58 117/171，全程沒倒；Kyokon、Utoghast、Haniwort、Terubozu 倒下 | 2（補在後排的主力） | 符合（只看主力，§13.6） |
+| Drake | Lv59 143/174，沒有人倒下 | 5 | 符合 |
+| Wallace | Lv60 127/177，沒有人倒下 | 4 | 符合 |
+
+Victory Road 的 Edgar、Katelynn、Quincy 都是單打：Katelynn 和 Quincy 面對面站著，走到兩人中間會變成雙打，所以從旁邊各自講話開戰。
+
+Glacia 的打法（逐回合，`turn.py`）：
+1. Crunch 兩下打倒 Yukinba Lv50；Yukijoro Lv50 在冰雹下會閃避（Snow Cloak），Wood Hammer 落空兩次後一下打倒。
+2. 主力剩 78：換 Kyokon 上場擋一下（倒下）→ 派 Utoghast → 這回合對後排的主力用 Hyper Potion（Utoghast 倒下）→ 主力滿血回場。**補一次血要賠兩隻隊友**，因為隊友每一隻都被一擊打倒。
+3. Yukijoro Lv52：Leaf Storm、Crunch（Glacia 用了 Full Restore）、Wood Hammer。
+4. 再一輪（Haniwort、Terubozu），主力滿血回場，Wood Hammer 一下打倒 Yukijoro Lv53，Crunch 一下打倒 Yukinba Lv52。
+- 靠時機選到的地方有兩處，要老實記下來：第 1 步和第 4 步的「一下打倒」各是 4 個和 12 個時機裡的 1 個和 3 個（`w:N` 在選單上多等幾格）。第 4 步常見的結果（12 個裡 7 個）是主力只剩 1–15 HP。也就是說這條線不是算得出來的固定結果，版面一動要重新找。
+- 打完在場外用 Elixir（主力的 PP）和 4 個 Revive（Drake、Wallace 要全隊站著），再喝一瓶藥。
+
+Wallace 的打法（逐回合）：他有四瓶 Full Restore，角色的 HP 低於大約 1/3 就會用（31% 用了、36% 沒用），所以每一隻都要從那條線以上一下打倒：
+- Magaryu：Leaf Storm 打到剩 31 → 他補滿 → Wood Hammer、Wood Hammer。Ningyomen、Shojoran、Umibozu、Onamazu 都是 Wood Hammer 一下（Shojoran、Umibozu 之前各喝一瓶，因為反作用力是對方 HP 的 1/3）。
+- Umibozu 的 Toxic 會讓主力中劇毒（沒有 Full Heal）；喝藥那一回合多等 4 格，它的 Toxic 就沒有命中。
+- Kumoryu（龍/飛行，草系只有 1/4）：喝藥 → Crunch（他補滿）→ Wood Hammer（只打 25）→ Rock Smash 兩下 → 喝藥 → Rock Smash 兩下（期間他又補了一次）→ Crunch 打倒。
+
+這一段踩到的坑：
+- Victory Road B1F 第一次走時連續遇到兩個訓練家，Crunch 的 PP 用完而全滅（回到 Ever Grande 的寶可夢中心）。改成進 B1F 前先喝藥，`AP_BATTLE_POTION=50` 讓戰鬥中也喝；那兩個訓練家會轉頭，重走時沒有遇到。主力到聯盟時 Crunch 的 PP 是 0，櫃台回血後才滿。
+- 四天王之間不能回 PP。B2F 瀑布上方 (28,5) 有隱藏的 Elixir，站在 (28,6) 面向上按 A；打完 Glacia 用掉。1F 的 Max Elixir 在上層（要從橋的西側過去），從這條路線走不到。
+- 聯盟櫃台和商店隔著櫃檯，要站在 (3,4)、(16,4) 面向上。門口的守衛要先講話才會讓開。
+- 場外對隊友用道具時，隊伍選單的游標會留在戰鬥中最後的位置（這次是第 2 格），Elixir 用在倒下的隊友上只會顯示「沒有效果」。先讀 `gPartyMenu.slotId` 再移動。
+- Wallace 的房間一進門就接對話和戰鬥，中間不會回到可以操作的狀態；打贏後一路到片尾結束也是。
+- 殿堂的「LEAGUE CHAMPION!」畫面要按 A（B 不會動）。
+
+片尾和重置：
+- 片尾約 18000 影格。角色圖只會抽圖鑑裡抓過的和御三家，這次出現的都是原創角色，沒有原版、也沒有空白（`SPECIES_NONE`）。
+- 片尾的文字還是原版的製作人員名單（Game Freak 的人名），這不在角色遷移的範圍內，要不要改是另一個決定。
+- 片尾最後遊戲會 `SoftReset`。無頭執行器加了 `expect-reset` 指令：允許接下來的一次重置，到腳本結束都沒有重置則照樣輸出 `ODDEX_RESET`（測試在 `tools/oddex/test_runner.py`，用遊戲自己的 A+B+START+SELECT 重置）。重置後大約 12 影格計數器會再歸零一次，所以預期的重置之後 60 影格內不再檢查。
+- 重置後先播開機動畫（還是原版的，有原版角色），按 A 跳過，到標題再按 A 進 CONTINUE 選單（PLAYER、TIME 13:09、POKéDEX 8、BADGES 8），腳本停在這裡。
+
+新增的錄製輔助（放在錄製目錄 `~/oddex-recording/tl/`，不在 repo）：`turn.py`（逐回合指定出招、換人、對指定隊友用藥、補位）、`adv.py`（重複一個指令並印出地圖和畫面的變化）、`trace.py`、`bag.py`。
 

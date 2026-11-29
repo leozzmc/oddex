@@ -451,7 +451,7 @@ c_files = ["src/pokemon_size_record.c"]
 
 [league]
 description = "After Juan: Waterfall, Ever Grande, Victory Road, the inner Meteor Falls, the Elite Four and Wallace"
-strict = false   # draft: nothing applied yet (Mark's League batch is on feat/league-draft)
+strict = true   # migrated: tools/headless/scripts/to_league.txt runs it through the credits
 # Reachability: stage_reach.py --rock-smash --cut --strength --surf, with and without --waterfall, over the
 # whole surface world from Ever Grande's lower sea. Waterfall (HM07, usable with the Rain Badge) adds exactly:
 # Ever Grande above its waterfall (the city's interiors and the League), Victory Road's three floors, and
