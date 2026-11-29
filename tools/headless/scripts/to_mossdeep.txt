@@ -490,6 +490,15 @@ wait 40
 hold DOWN 48
 hold DOWN 16
 wait 40
+repeat 15 press A 2 30
+press DOWN 2 20
+repeat 18 press A 2 30
+press B 2 30
+hold DOWN 16
+wait 40
+hold DOWN 48
+hold DOWN 16
+wait 40
 hold DOWN 16
 wait 40
 hold DOWN 16
@@ -502,6 +511,133 @@ hold LEFT 16
 hold DOWN 16
 hold LEFT 16
 hold DOWN 240
+press B 2 30
+press B 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
 hold RIGHT 224
 hold UP 16
 hold RIGHT 32
@@ -511,22 +647,146 @@ hold UP 16
 hold RIGHT 144
 hold RIGHT 16
 wait 40
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
 hold RIGHT 16
 wait 40
-repeat 15 press A 2 30
-press DOWN 2 20
-repeat 18 press A 2 30
 hold RIGHT 16
 wait 40
 wait 2
 hold RIGHT 16
 wait 60
-repeat 5 press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
 wait 2
 hold DOWN 32
 wait 4
 wait 2
 hold RIGHT 80
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press DOWN 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press B 2 30
+wait 2
+hold RIGHT 64
+wait 4
 wait 4
 wait 2
 hold DOWN 64
@@ -570,6 +830,25 @@ hold RIGHT 48
 hold DOWN 48
 hold RIGHT 80
 hold DOWN 16
+press UP 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 30 press A 2 30
+repeat 5 press A 2 40
+repeat 23 press A 2 30
+press LEFT 2 20
+repeat 57 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 27 press A 2 30
+press LEFT 2 20
+repeat 43 press A 2 30
+press B 2 30
+wait 2
+press RIGHT 3 20
+hold RIGHT 32
+hold DOWN 16
 hold RIGHT 16
 hold DOWN 16
 hold RIGHT 176
@@ -577,6 +856,28 @@ hold RIGHT 16
 wait 40
 hold RIGHT 16
 wait 40
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press B 2 30
 hold RIGHT 16
 wait 40
 wait 2
@@ -591,18 +892,59 @@ hold UP 16
 wait 40
 hold UP 16
 wait 40
-repeat 15 press A 2 30
-press DOWN 2 20
-repeat 18 press A 2 30
 wait 2
 press RIGHT 3 20
 hold RIGHT 64
 hold RIGHT 48
-repeat 15 press B 2 30
-repeat 10 press A 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press RIGHT 2 20
 press DOWN 2 20
-repeat 22 press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 hold RIGHT 48
 wait 2
 press DOWN 3 20
@@ -610,40 +952,36 @@ hold DOWN 16
 wait 40
 wait 2
 press RIGHT 3 20
-hold RIGHT 16
-wait 40
-hold RIGHT 16
-wait 40
-hold RIGHT 16
+wait 2
+hold RIGHT 48
+wait 4
+wait 2
 hold DOWN 80
+wait 4
+wait 2
 hold RIGHT 160
-hold RIGHT 112
-repeat 15 press B 2 30
-repeat 8 press A 2 30
+wait 4
+repeat 4 press B 2 30
+repeat 21 press A 2 30
 press DOWN 2 20
-repeat 26 press A 2 30
+repeat 30 press A 2 30
 press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
 repeat 22 press A 2 30
-hold RIGHT 112
-wait 10
-press START 2 40
-press A 2 90
-press A 2 40
-press A 2 90
 press LEFT 2 20
-press A 2 120
-press A 2 60
-repeat 5 press B 2 40
-hold RIGHT 16
-hold UP 16
-repeat 15 press B 2 30
-repeat 13 press A 2 30
+press A 2 30
+press RIGHT 2 20
+repeat 76 press A 2 30
+press B 2 30
+wait 2
+hold RIGHT 112
+wait 4
+repeat 8 press B 2 30
+repeat 21 press A 2 30
 press DOWN 2 20
 repeat 64 press A 2 30
-hold UP 16
-wait 2
-press RIGHT 3 20
-hold RIGHT 16
+repeat 11 press B 2 30
 repeat 15 press B 2 30
 wait 10
 press START 2 40
@@ -856,6 +1194,10 @@ wait 2
 press DOWN 3 20
 hold DOWN 16
 wait 40
+wait 2
+press UP 3 20
+hold UP 16
+wait 40
 hold DOWN 16
 hold LEFT 16
 hold DOWN 32
@@ -896,6 +1238,19 @@ hold DOWN 32
 wait 4
 wait 2
 hold LEFT 176
+repeat 6 press A 2 30
+press DOWN 2 20
+repeat 18 press A 2 30
+press B 2 30
+wait 2
+press LEFT 3 20
+hold LEFT 16
+wait 40
+hold LEFT 192
+hold LEFT 16
+wait 40
+hold LEFT 16
+wait 40
 wait 4
 repeat 11 press A 2 30
 press DOWN 2 20
@@ -936,6 +1291,21 @@ press DOWN 2 20
 repeat 21 press A 2 30
 press B 2 30
 hold DOWN 16
+wait 2
+hold UP 32
+wait 4
+wait 2
+hold UP 8
+wait 4
+hold DOWN 16
+hold UP 16
+hold DOWN 16
+hold UP 16
+hold DOWN 16
+hold UP 16
+hold DOWN 16
+hold UP 16
+hold DOWN 16
 hold UP 16
 hold DOWN 16
 hold UP 16
@@ -947,18 +1317,29 @@ hold DOWN 16
 hold UP 16
 hold DOWN 16
 hold UP 16
+hold DOWN 16
+hold UP 16
+hold DOWN 16
+hold UP 16
+hold DOWN 16
+hold UP 16
+hold DOWN 16
+hold UP 16
+hold DOWN 16
+hold UP 16
+hold DOWN 16
+hold UP 16
+hold DOWN 16
+hold UP 16
+hold DOWN 16
 repeat 15 press A 2 30
-wait 20
 press RIGHT 2 20
 press A 2 90
 press RIGHT 2 40
-press DOWN 2 20
-press DOWN 2 20
+repeat 2 press DOWN 2 20
 press A 2 40
 press A 2 60
-repeat 18 press B 2 30
-press R 2 60
-repeat 33 press B 2 30
+repeat 36 press B 2 30
 wait 10
 press START 2 40
 press A 2 90
@@ -984,6 +1365,12 @@ press A 2 90
 press LEFT 2 40
 press LEFT 2 40
 repeat 3 press B 2 40
+wait 2
+hold DOWN 8
+wait 4
+wait 2
+hold DOWN 8
+wait 4
 # Surf down Route 122 to Mt. Pyre, through 1F and up the outside to the summit: four Aqua grunts
 # (potions between), Archie leaves with the orb and the old couple hand over the MAGMA EMBLEM.
 wait 2
@@ -1027,16 +1414,10 @@ wait 2
 hold DOWN 8
 wait 4
 wait 2
-hold DOWN 8
+hold UP 8
 wait 4
 wait 2
-hold LEFT 8
-wait 4
-wait 2
-hold LEFT 8
-wait 4
-wait 2
-hold DOWN 8
+hold UP 8
 wait 4
 wait 2
 hold DOWN 8
@@ -1066,6 +1447,21 @@ wait 2
 hold DOWN 8
 wait 4
 wait 2
+hold LEFT 8
+wait 4
+wait 2
+hold LEFT 8
+wait 4
+wait 2
+hold DOWN 8
+wait 4
+wait 2
+hold DOWN 8
+wait 4
+wait 2
+wait 2
+hold DOWN 8
+wait 4
 hold DOWN 8
 wait 4
 wait 2
@@ -1145,6 +1541,10 @@ hold RIGHT 8
 wait 4
 wait 2
 hold RIGHT 8
+wait 4
+repeat 10 press B 2 30
+wait 2
+hold RIGHT 32
 wait 4
 wait 2
 hold RIGHT 8
@@ -1266,6 +1666,8 @@ wait 4
 wait 2
 hold LEFT 16
 wait 4
+hold DOWN 16
+hold LEFT 128
 wait 2
 hold LEFT 16
 wait 4
@@ -1667,7 +2069,44 @@ press UP 2 20
 press A 2 60
 wait 300
 wait 60
-hold DOWN 64
+wait 2
+hold UP 16
+wait 90
+repeat 2 press B 2 30
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 30
+press UP 3 20
+press A 2 40
+repeat 20 press A 2 30
+repeat 6 press B 2 30
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 90
+hold DOWN 80
+hold DOWN 32
 hold RIGHT 320
 hold UP 16
 repeat 2 hold RIGHT 16
@@ -1680,9 +2119,13 @@ hold RIGHT 32
 hold UP 176
 hold RIGHT 32
 hold UP 16
-hold RIGHT 16
-hold UP 32
 hold RIGHT 48
+wait 2
+hold UP 32
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
 wait 2
 hold UP 48
 wait 4
@@ -1833,6 +2276,19 @@ hold LEFT 16
 wait 4
 wait 2
 hold LEFT 16
+repeat 12 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+press B 2 30
+wait 2
+press UP 3 20
+hold UP 48
+wait 2
+press LEFT 3 20
+hold LEFT 32
+hold DOWN 16
+hold LEFT 16
 wait 4
 wait 2
 hold LEFT 16
@@ -1914,6 +2370,9 @@ wait 2
 hold RIGHT 16
 wait 4
 wait 2
+press LEFT 3 20
+hold LEFT 32
+wait 2
 hold RIGHT 16
 wait 4
 wait 2
@@ -1953,6 +2412,16 @@ wait 4
 wait 2
 hold RIGHT 16
 wait 4
+repeat 16 press A 2 30
+press RIGHT 2 20
+repeat 40 press A 2 30
+press B 2 30
+wait 2
+press RIGHT 3 20
+hold RIGHT 16
+wait 2
+press LEFT 3 20
+hold LEFT 16
 wait 2
 hold RIGHT 16
 wait 4
@@ -1993,6 +2462,18 @@ wait 2
 hold DOWN 16
 wait 4
 repeat 13 press B 2 30
+press A 2 30
+press RIGHT 2 20
+repeat 20 press A 2 30
+press B 2 30
+wait 2
+press RIGHT 3 20
+hold RIGHT 32
+wait 2
+press DOWN 3 20
+hold DOWN 32
+hold RIGHT 48
+hold DOWN 80
 repeat 24 press A 2 30
 press DOWN 2 20
 repeat 26 press A 2 30
@@ -2033,6 +2514,11 @@ wait 4
 wait 2
 hold DOWN 16
 wait 4
+repeat 10 press A 2 30
+repeat 3 press DOWN 2 20
+repeat 22 press A 2 30
+press B 2 30
+hold DOWN 192
 wait 2
 hold DOWN 16
 wait 4
@@ -2113,6 +2599,27 @@ wait 4
 wait 2
 hold DOWN 16
 wait 4
+repeat 5 press A 2 30
+press B 2 30
+wait 2
+press RIGHT 3 20
+hold RIGHT 128
+repeat 16 press A 2 30
+press RIGHT 2 20
+repeat 27 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 17 press A 2 30
+press LEFT 2 20
+press A 2 30
+press LEFT 2 20
+press DOWN 2 20
+repeat 22 press A 2 30
+hold RIGHT 16
+repeat 15 press B 2 30
+hold RIGHT 16
+hold DOWN 48
 wait 2
 hold DOWN 16
 wait 4
@@ -2153,6 +2660,17 @@ hold LEFT 16
 wait 4
 wait 2
 hold LEFT 16
+repeat 14 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+press B 2 30
+wait 2
+press LEFT 3 20
+hold LEFT 64
+wait 2
+press RIGHT 3 20
+hold RIGHT 16
 wait 4
 wait 2
 hold LEFT 16
@@ -2193,6 +2711,11 @@ wait 2
 hold DOWN 16
 wait 4
 wait 2
+repeat 8 press A 2 30
+press DOWN 2 20
+repeat 25 press A 2 30
+press B 2 30
+hold DOWN 48
 hold DOWN 16
 wait 4
 wait 2
@@ -2233,6 +2756,13 @@ wait 4
 wait 2
 hold RIGHT 16
 wait 4
+repeat 6 press A 2 30
+press DOWN 2 20
+repeat 21 press A 2 30
+press B 2 30
+wait 2
+press RIGHT 3 20
+hold RIGHT 96
 wait 2
 hold RIGHT 16
 wait 4
@@ -2273,6 +2803,19 @@ wait 2
 hold LEFT 16
 wait 4
 wait 2
+wait 10
+press START 2 40
+press A 2 90
+press A 2 40
+press A 2 90
+press LEFT 2 20
+press A 2 120
+press A 2 60
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
 hold LEFT 16
 wait 4
 wait 2
@@ -2313,6 +2856,16 @@ hold RIGHT 16
 wait 4
 wait 2
 hold RIGHT 16
+repeat 16 press A 2 30
+press RIGHT 2 20
+repeat 50 press A 2 30
+press B 2 30
+wait 2
+press RIGHT 3 20
+hold RIGHT 32
+wait 2
+press LEFT 3 20
+hold LEFT 16
 wait 4
 wait 2
 hold RIGHT 16
@@ -2433,6 +2986,9 @@ wait 2
 hold RIGHT 16
 wait 4
 wait 2
+wait 2
+press LEFT 3 20
+hold LEFT 16
 hold RIGHT 16
 wait 4
 wait 2
@@ -2473,9 +3029,20 @@ repeat 24 press A 2 30
 press RIGHT 2 20
 press DOWN 2 20
 repeat 29 press A 2 30
-repeat 3 press DOWN 2 20
-repeat 22 press A 2 30
 press B 2 30
+press B 2 30
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
 wait 2
 hold LEFT 16
 wait 4
@@ -2492,28 +3059,12 @@ wait 2
 hold LEFT 16
 wait 4
 repeat 17 press A 2 30
-press RIGHT 2 20
-repeat 23 press A 2 30
+press DOWN 2 20
+repeat 21 press A 2 30
 press B 2 30
 wait 2
 hold LEFT 16
 wait 4
-wait 2
-hold LEFT 16
-wait 4
-wait 2
-hold LEFT 16
-wait 4
-wait 2
-hold LEFT 16
-wait 4
-wait 2
-hold LEFT 16
-wait 4
-repeat 17 press A 2 30
-press RIGHT 2 20
-repeat 49 press A 2 30
-press B 2 30
 wait 2
 hold LEFT 16
 wait 4
@@ -2550,6 +3101,16 @@ wait 4
 wait 2
 hold DOWN 16
 wait 4
+repeat 16 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 17 press A 2 30
+press LEFT 2 20
+press A 2 30
+press RIGHT 2 20
+repeat 23 press A 2 30
+press B 2 30
 wait 2
 hold DOWN 16
 wait 4
@@ -2633,6 +3194,15 @@ wait 4
 wait 2
 hold UP 16
 wait 4
+repeat 13 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+press B 2 30
+wait 2
+press LEFT 3 20
+hold LEFT 16
+hold UP 64
 wait 2
 hold UP 16
 wait 4
@@ -2673,6 +3243,27 @@ wait 4
 wait 2
 hold UP 16
 wait 4
+press A 2 30
+press LEFT 2 20
+press DOWN 2 20
+repeat 36 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 30 press A 2 30
+press LEFT 2 20
+repeat 36 press A 2 30
+press B 2 30
+wait 2
+press LEFT 3 20
+hold LEFT 32
+repeat 15 press B 2 30
+hold LEFT 32
+wait 2
+press UP 3 20
+hold UP 16
+hold LEFT 48
+hold UP 16
 wait 2
 hold UP 16
 wait 4
@@ -2713,6 +3304,11 @@ hold LEFT 16
 wait 4
 repeat 12 press B 2 30
 repeat 24 press A 2 30
+repeat 13 press A 2 30
+press B 2 30
+wait 2
+press LEFT 3 20
+hold LEFT 16
 press RIGHT 2 20
 press DOWN 2 20
 repeat 109 press A 2 30
@@ -2753,6 +3349,36 @@ wait 4
 wait 2
 hold LEFT 16
 wait 4
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 17 press A 2 30
+press LEFT 2 20
+press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 21 press A 2 30
+press LEFT 2 20
+repeat 58 press A 2 30
+press B 2 30
+wait 60
+press START 2 40
+press UP 2 15
+press A 2 90
+press A 2 40
+press A 2 90
+repeat 2 press RIGHT 2 60
+press A 2 40
+repeat 2 press DOWN 2 20
+press A 2 40
+repeat 2 press UP 2 20
+press A 2 60
+repeat 8 press B 2 60
+wait 30
+wait 2
+press LEFT 3 20
+hold LEFT 176
+hold DOWN 16
 wait 2
 hold LEFT 16
 wait 4
@@ -2793,6 +3419,21 @@ wait 2
 hold DOWN 16
 wait 4
 wait 2
+repeat 30 press A 2 30
+press B 2 30
+wait 2
+press LEFT 3 20
+hold LEFT 48
+hold DOWN 32
+hold LEFT 16
+repeat 16 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+hold LEFT 16
+repeat 15 press B 2 30
+hold LEFT 16
+hold DOWN 96
 hold DOWN 16
 wait 4
 wait 2
@@ -2833,10 +3474,10 @@ hold RIGHT 16
 wait 4
 wait 2
 hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
+wait 10
+press START 2 40
+press DOWN 2 20
+press B 2 40
 wait 10
 press START 2 40
 press A 2 90
@@ -2845,21 +3486,291 @@ press A 2 90
 press LEFT 2 20
 press A 2 120
 press A 2 60
-repeat 5 press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
 wait 2
 hold RIGHT 16
 wait 20
 press A 2 60
-repeat 71 press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
 shot shots/s03_maxie_battle.png
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press A 2 30
 press RIGHT 2 20
 press DOWN 2 20
-repeat 106 press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press RIGHT 2 20
+press A 2 30
+press A 2 40
+press A 2 40
+press A 2 40
+press A 2 40
+press A 2 40
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press LEFT 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press LEFT 2 20
 press UP 2 20
-repeat 83 press A 2 30
-repeat 15 press B 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press RIGHT 2 20
+press A 2 30
+press A 2 40
+press A 2 40
+press A 2 40
+press A 2 40
+press A 2 40
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press LEFT 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
 # Back up through the hideout (the boulders again from the north), Fly to Slateport (2 right, 7 down),
 # heal; Capt. Stern's interview outside the harbor, then Archie takes the submarine.
 wait 10
@@ -2902,6 +3813,28 @@ repeat 60 press A 2 30
 press B 2 30
 wait 2
 hold LEFT 16
+repeat 9 press A 2 30
+press B 2 30
+wait 60
+press START 2 40
+press UP 2 15
+press A 2 90
+press A 2 40
+press A 2 90
+repeat 2 press RIGHT 2 60
+press A 2 40
+repeat 3 press DOWN 2 20
+press A 2 40
+repeat 3 press UP 2 20
+press A 2 60
+repeat 8 press B 2 60
+wait 30
+wait 2
+press LEFT 3 20
+hold LEFT 16
+wait 2
+press RIGHT 3 20
+hold RIGHT 16
 wait 4
 wait 2
 hold UP 16
@@ -3022,6 +3955,32 @@ wait 4
 wait 2
 hold DOWN 16
 wait 4
+repeat 9 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 18 press A 2 30
+press LEFT 2 20
+press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 24 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 17 press A 2 30
+press LEFT 2 20
+repeat 23 press A 2 30
+press B 2 30
+hold DOWN 16
+hold RIGHT 32
+hold DOWN 16
+hold RIGHT 16
+hold DOWN 16
+hold RIGHT 16
+hold DOWN 16
+hold RIGHT 16
+hold DOWN 32
 wait 2
 hold RIGHT 16
 wait 4
@@ -3062,6 +4021,15 @@ wait 2
 hold RIGHT 16
 wait 4
 wait 2
+repeat 13 press A 2 30
+press DOWN 2 20
+repeat 38 press A 2 30
+press B 2 30
+wait 2
+press RIGHT 3 20
+hold RIGHT 16
+hold DOWN 64
+hold RIGHT 16
 hold DOWN 16
 wait 4
 wait 2
@@ -3101,6 +4069,16 @@ wait 2
 hold RIGHT 16
 wait 4
 wait 2
+hold UP 16
+repeat 13 press A 2 30
+press DOWN 2 20
+repeat 43 press A 2 30
+press B 2 30
+wait 2
+press RIGHT 3 20
+hold RIGHT 32
+hold UP 32
+hold RIGHT 16
 hold UP 16
 wait 4
 wait 2
@@ -3142,6 +4120,14 @@ wait 2
 hold UP 16
 wait 4
 wait 2
+wait 2
+press RIGHT 3 20
+hold RIGHT 32
+wait 2
+press UP 3 20
+hold UP 16
+hold RIGHT 48
+hold UP 32
 hold UP 16
 wait 4
 wait 2
@@ -3222,6 +4208,12 @@ wait 2
 hold RIGHT 16
 wait 4
 wait 2
+wait 2
+press UP 3 20
+hold UP 32
+wait 2
+press DOWN 3 20
+hold DOWN 16
 hold UP 16
 wait 4
 wait 2
@@ -3262,86 +4254,68 @@ hold LEFT 16
 wait 4
 wait 2
 hold LEFT 16
+wait 2
+press LEFT 3 20
+hold LEFT 96
+wait 2
+press RIGHT 3 20
+hold RIGHT 16
+hold UP 48
+hold RIGHT 16
 wait 4
 wait 2
-hold LEFT 16
+hold RIGHT 16
 wait 4
 wait 2
-hold LEFT 16
+hold RIGHT 16
 wait 4
 wait 2
-hold LEFT 16
+hold RIGHT 16
 wait 4
 wait 2
-hold LEFT 16
+hold RIGHT 16
 wait 4
 wait 2
-hold LEFT 16
+hold RIGHT 16
 wait 4
-repeat 49 press A 2 30
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+repeat 9 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
 press B 2 30
-wait 10
-press START 2 40
-press A 2 90
-press A 2 40
-press A 2 90
-press LEFT 2 20
-press A 2 120
-press A 2 60
-repeat 6 press B 2 40
 wait 2
-hold LEFT 16
-wait 4
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
+press RIGHT 3 20
+hold RIGHT 48
+hold UP 48
+hold RIGHT 80
+repeat 15 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+hold RIGHT 48
 wait 4
 wait 2
 hold RIGHT 16
@@ -3422,45 +4396,10 @@ wait 2
 hold UP 16
 wait 4
 wait 2
-hold RIGHT 16
-wait 4
 wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold UP 16
-wait 4
-repeat 73 press A 2 30
-press B 2 30
-wait 10
-press START 2 40
-press A 2 90
-press A 2 40
-press A 2 90
-press LEFT 2 20
-press A 2 120
-press A 2 60
-repeat 6 press B 2 40
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold UP 16
+press RIGHT 3 20
+hold RIGHT 48
+hold UP 96
 wait 4
 repeat 16 press A 2 30
 press RIGHT 2 20
@@ -3502,6 +4441,18 @@ hold LEFT 16
 wait 4
 wait 2
 hold UP 16
+repeat 11 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+press B 2 30
+wait 2
+press LEFT 3 20
+hold LEFT 112
+wait 2
+press UP 3 20
+hold UP 16
+hold RIGHT 16
 wait 4
 wait 2
 hold LEFT 16
@@ -3582,6 +4533,12 @@ hold LEFT 16
 wait 4
 wait 2
 hold LEFT 16
+wait 2
+press LEFT 3 20
+hold LEFT 16
+wait 2
+press RIGHT 3 20
+hold RIGHT 16
 wait 4
 repeat 16 press A 2 30
 press RIGHT 2 20
@@ -3622,6 +4579,18 @@ hold LEFT 16
 wait 4
 wait 2
 hold LEFT 16
+repeat 7 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+press B 2 30
+wait 2
+press LEFT 3 20
+hold LEFT 128
+wait 2
+press UP 3 20
+hold UP 16
+hold RIGHT 16
 wait 4
 wait 2
 hold LEFT 16
@@ -3635,6 +4604,55 @@ wait 4
 wait 2
 hold LEFT 16
 wait 4
+wait 2
+hold UP 16
+wait 120
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+repeat 5 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+press B 2 30
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+repeat 16 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+press B 2 30
 wait 2
 hold UP 16
 wait 120
@@ -3782,6 +4800,25 @@ wait 2
 hold LEFT 16
 wait 4
 wait 2
+repeat 13 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+press B 2 30
+wait 2
+press LEFT 3 20
+hold LEFT 48
+wait 2
+press DOWN 3 20
+hold DOWN 32
+hold RIGHT 16
+repeat 16 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+hold RIGHT 16
+repeat 15 press B 2 30
+hold RIGHT 16
 hold LEFT 16
 wait 4
 wait 2
@@ -3822,11 +4859,19 @@ wait 4
 wait 2
 hold DOWN 16
 wait 20
+repeat 12 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+press B 2 30
+hold DOWN 64
 press A 2 60
 press A 2 90
 press A 2 180
 press A 2 240
-repeat 3 press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
 wait 2
 hold DOWN 16
 wait 30
@@ -3843,20 +4888,53 @@ wait 10
 wait 2
 hold RIGHT 48
 wait 4
-repeat 64 press A 2 30
-press B 2 30
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
 wait 2
 hold RIGHT 48
 wait 4
 wait 2
 hold DOWN 160
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press B 2 30
+wait 2
+hold DOWN 16
+wait 4
 wait 4
 wait 2
 hold DOWN 32
 wait 200
 wait 10
 press START 2 40
-press UP 2 20
 press A 2 90
 press LEFT 2 20
 repeat 4 press DOWN 2 20
@@ -4604,6 +5682,8 @@ press RIGHT 2 20
 press DOWN 2 20
 repeat 24 press A 2 30
 repeat 2 press B 2 30
+repeat 18 press A 2 30
+repeat 2 press B 2 30
 # Down to B2F: Matt, and the submarine leaves; the sea east of Lilycove opens.
 wait 2
 hold DOWN 16
@@ -4725,6 +5805,11 @@ wait 2
 hold RIGHT 16
 wait 4
 wait 2
+repeat 5 press A 2 30
+press B 2 30
+wait 2
+press RIGHT 3 20
+hold RIGHT 64
 hold RIGHT 16
 wait 4
 wait 2
@@ -4765,56 +5850,69 @@ wait 4
 wait 2
 hold RIGHT 16
 wait 4
-wait 2
-hold RIGHT 16
-wait 120
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold UP 16
-wait 4
-wait 2
-hold LEFT 16
-wait 4
-wait 2
-hold LEFT 16
-wait 4
-wait 2
-hold UP 16
-wait 120
-wait 2
-hold DOWN 16
-wait 4
-wait 2
-hold DOWN 16
-wait 4
-wait 2
-hold DOWN 16
-wait 4
-wait 2
-hold DOWN 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold DOWN 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
-wait 2
-hold RIGHT 16
-wait 4
+press A 2 30
+repeat 5 press A 2 40
+repeat 27 press A 2 30
+press LEFT 2 20
+press A 2 30
+press RIGHT 2 20
+repeat 35 press A 2 30
 repeat 6 press B 2 30
+wait 2
+press RIGHT 3 20
+hold RIGHT 48
+wait 2
+hold RIGHT 16
+wait 120
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold UP 16
+wait 120
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+repeat 5 press B 2 30
 repeat 24 press A 2 30
+press RIGHT 2 20
 press DOWN 2 20
 repeat 28 press A 2 30
 repeat 3 press B 2 30
@@ -4925,6 +6023,21 @@ repeat 65 press A 2 30
 press B 2 30
 wait 2
 hold LEFT 16
+repeat 10 press A 2 30
+press B 2 30
+wait 10
+press START 2 40
+press A 2 90
+press A 2 40
+press A 2 90
+press LEFT 2 20
+press A 2 120
+press A 2 60
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
 wait 4
 wait 2
 hold LEFT 16
@@ -5003,6 +6116,10 @@ press DOWN 2 20
 repeat 32 press A 2 30
 press RIGHT 2 20
 repeat 35 press A 2 30
+repeat 19 press B 2 30
+press A 2 30
+press UP 2 20
+repeat 22 press A 2 30
 repeat 19 press B 2 30
 # Out through the hideout's pool, Surf east across Route 124 (swimmers, potions) to Mossdeep; heal.
 wait 10
@@ -5285,6 +6402,28 @@ press A 2 90
 press A 2 40
 press A 2 90
 press LEFT 2 20
+repeat 3 press DOWN 2 20
+repeat 15 press A 2 30
+press RIGHT 2 20
+repeat 149 press A 2 30
+press B 2 30
+wait 4
+repeat 14 press B 2 30
+repeat 25 press A 2 30
+press DOWN 2 20
+repeat 198 press A 2 30
+repeat 5 press DOWN 2 20
+repeat 119 press A 2 30
+press RIGHT 2 20
+press UP 2 20
+repeat 36 press A 2 30
+press B 2 30
+wait 10
+press START 2 40
+press A 2 90
+press A 2 40
+press A 2 90
+press LEFT 2 20
 press A 2 120
 press A 2 60
 repeat 6 press B 2 40
@@ -5405,6 +6544,17 @@ wait 2
 hold RIGHT 8
 wait 4
 wait 2
+repeat 29 press A 2 30
+press B 2 30
+wait 2
+hold DOWN 40
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 8
+wait 4
 hold RIGHT 8
 wait 4
 wait 2
@@ -5445,6 +6595,20 @@ wait 2
 hold RIGHT 8
 wait 4
 wait 2
+repeat 10 press A 2 30
+press B 2 30
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 8
+wait 4
+wait 2
+hold RIGHT 8
+wait 4
+wait 2
+hold RIGHT 8
+wait 4
 hold RIGHT 8
 wait 4
 wait 2
@@ -5685,6 +6849,11 @@ hold RIGHT 8
 wait 4
 wait 2
 hold RIGHT 8
+repeat 34 press A 2 30
+press B 2 30
+wait 2
+hold RIGHT 48
+wait 4
 wait 4
 wait 2
 hold RIGHT 8
@@ -6010,8 +7179,123 @@ hold DOWN 16
 wait 4
 wait 2
 hold DOWN 16
-wait 90
-repeat 2 press B 2 30
+wait 120
+press B 2 30
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold UP 16
+wait 120
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold LEFT 16
+wait 20
+press A 2 90
+press A 2 90
+press A 2 120
+repeat 3 press DOWN 2 20
+press A 2 60
+press RIGHT 2 20
+press UP 2 20
+press A 2 60
+press A 2 90
+press A 2 60
+wait 30
+press B 2 60
+press B 2 60
+press B 2 60
+press B 2 60
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 4
+wait 2
+hold DOWN 16
+wait 120
+press B 2 30
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
 wait 2
 hold LEFT 16
 wait 4
@@ -6224,6 +7508,22 @@ wait 4
 wait 2
 hold DOWN 16
 wait 4
+repeat 7 press B 2 30
+repeat 62 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 27 press A 2 30
+press LEFT 2 20
+repeat 62 press A 2 30
+press B 2 30
+wait 2
+press RIGHT 3 20
+hold RIGHT 32
+hold RIGHT 16
+repeat 15 press B 2 30
+hold RIGHT 16
+hold DOWN 16
 repeat 6 press B 2 30
 repeat 21 press A 2 30
 press RIGHT 2 20
@@ -6263,6 +7563,16 @@ wait 2
 hold LEFT 16
 wait 4
 wait 2
+hold DOWN 16
+wait 2
+press RIGHT 3 20
+hold RIGHT 16
+hold DOWN 64
+hold LEFT 16
+hold DOWN 16
+hold LEFT 16
+hold DOWN 16
+hold LEFT 16
 hold DOWN 16
 wait 4
 wait 2
@@ -6385,10 +7695,7 @@ wait 2
 hold UP 16
 wait 4
 repeat 10 press B 2 30
-repeat 26 press A 2 30
-press RIGHT 2 20
-press DOWN 2 20
-repeat 73 press A 2 30
+repeat 94 press A 2 30
 press B 2 30
 wait 2
 hold DOWN 16
@@ -6422,8 +7729,6 @@ wait 4
 wait 2
 hold RIGHT 16
 wait 4
-wait 2
-hold UP 16
 wait 4
 press B 2 30
 wait 2
@@ -6464,6 +7769,12 @@ wait 4
 wait 2
 hold DOWN 16
 wait 4
+repeat 5 press A 2 30
+press B 2 30
+wait 2
+press LEFT 3 20
+hold LEFT 16
+hold DOWN 16
 wait 2
 hold DOWN 16
 wait 4
@@ -6504,6 +7815,23 @@ press DOWN 2 20
 repeat 29 press A 2 30
 press B 2 30
 wait 10
+press A 2 30
+press RIGHT 2 20
+repeat 26 press A 2 30
+press B 2 30
+wait 10
+press START 2 40
+press A 2 90
+press A 2 40
+press A 2 90
+press LEFT 2 20
+press A 2 120
+press A 2 60
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
 press START 2 40
 press A 2 90
 press A 2 40
@@ -6985,42 +8313,64 @@ press B 2 30
 press B 2 30
 press B 2 30
 press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
+repeat 38 press B 2 30
+repeat 2 press DOWN 2 20
+repeat 15 press A 2 30
+press RIGHT 2 20
+repeat 43 press A 2 30
+repeat 6 press DOWN 2 20
+repeat 59 press A 2 30
+repeat 4 press DOWN 2 20
+repeat 16 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 32 press A 2 30
+press LEFT 2 20
+press A 2 30
+press UP 2 20
+repeat 46 press A 2 30
+press DOWN 2 20
+repeat 75 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 35 press A 2 30
+press LEFT 2 20
+repeat 50 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 26 press A 2 30
+press LEFT 2 20
+repeat 145 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 37 press A 2 30
+press LEFT 2 20
+repeat 28 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 28 press A 2 30
+press LEFT 2 20
+repeat 29 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 29 press A 2 30
+press LEFT 2 20
+repeat 71 press A 2 30
+repeat 3 press B 2 30
 shot shots/s08_mind_badge.png
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
+repeat 39 press B 2 30
+wait 10
+press START 2 40
+press A 2 90
+press A 2 40
+press A 2 90
+press LEFT 2 20
+press A 2 120
+press A 2 60
+repeat 6 press B 2 40

@@ -851,6 +851,21 @@ press A 2 60
 wait 2
 hold LEFT 16
 wait 20
+press A 2 30
+press B 2 30
+wait 2
+hold UP 8
+wait 4
+wait 2
+hold UP 8
+wait 4
+wait 2
+hold LEFT 40
+wait 4
+press B 2 30
+wait 2
+hold LEFT 32
+wait 4
 press A 2 120
 press A 2 60
 wait 2
@@ -1051,33 +1066,28 @@ press B 2 40
 press B 2 40
 wait 2
 hold UP 8
+press A 2 30
+press RIGHT 2 20
+repeat 28 press A 2 30
+press B 2 30
+wait 2
+hold UP 40
 wait 4
 wait 2
 hold UP 8
 wait 4
 wait 2
-hold UP 8
-wait 4
-wait 2
-hold UP 8
-wait 4
-wait 2
-hold UP 8
-wait 4
-wait 2
-hold UP 8
+hold RIGHT 24
 wait 4
 wait 2
 hold RIGHT 8
 wait 4
-wait 2
-hold RIGHT 8
-wait 4
-wait 2
-hold RIGHT 8
-wait 4
-wait 2
-hold RIGHT 8
+repeat 7 press B 2 30
+repeat 57 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 36 press A 2 30
+press B 2 30
 wait 4
 repeat 6 press B 2 30
 repeat 21 press A 2 30
@@ -1131,21 +1141,113 @@ wait 2
 hold RIGHT 8
 wait 4
 wait 2
+wait 10
+press START 2 40
+press A 2 90
+press A 2 40
+press A 2 90
+press LEFT 2 20
+press A 2 120
+press A 2 60
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
 hold UP 8
 wait 4
 wait 2
 hold UP 8
 wait 4
 press B 2 30
-wait 20
-repeat 6 press B 2 30
-repeat 20 press A 2 30
-press DOWN 2 20
-repeat 26 press A 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press RIGHT 2 20
+press DOWN 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press UP 2 20
-repeat 38 press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press B 2 30
+wait 20
 wait 2
 hold UP 16
 wait 20
@@ -1166,7 +1268,11 @@ hold UP 16
 wait 20
 press A 2 120
 press A 2 60
-repeat 5 press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
 wait 2
 hold UP 8
 wait 4
@@ -1451,6 +1557,15 @@ hold LEFT 8
 wait 4
 wait 2
 hold UP 8
+repeat 5 press B 2 30
+repeat 46 press A 2 30
+press B 2 30
+wait 2
+hold UP 8
+wait 4
+wait 2
+hold UP 8
+wait 4
 wait 4
 wait 2
 hold LEFT 8
@@ -1898,11 +2013,108 @@ hold UP 16
 wait 20
 press A 2 60
 press B 2 30
-repeat 21 press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press DOWN 2 20
-repeat 28 press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press RIGHT 2 20
-repeat 24 press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press B 2 30
+press A 2 30
+press UP 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press B 2 30
 wait 2
 hold RIGHT 16
@@ -2025,6 +2237,16 @@ press A 2 120
 press A 2 60
 wait 2
 hold DOWN 16
+wait 20
+press A 2 120
+press A 2 60
+repeat 24 press A 2 30
+press RIGHT 2 20
+repeat 27 press A 2 30
+press B 2 30
+wait 2
+hold DOWN 48
+wait 4
 wait 20
 press A 2 120
 press A 2 60
@@ -2228,6 +2450,24 @@ hold DOWN 8
 wait 4
 wait 2
 hold DOWN 8
+press UP 2 20
+press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 30 press A 2 30
+press RIGHT 2 20
+press A 2 30
+repeat 5 press A 2 40
+repeat 17 press A 2 30
+press LEFT 2 20
+repeat 32 press A 2 30
+press B 2 30
+wait 2
+hold DOWN 32
+wait 4
+wait 2
+hold DOWN 8
+wait 4
 wait 4
 wait 2
 hold DOWN 8
@@ -2388,6 +2628,33 @@ wait 4
 wait 2
 hold DOWN 16
 wait 20
+press B 2 30
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold RIGHT 32
+wait 4
+wait 2
+hold DOWN 32
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 10
+press START 2 40
+press A 2 90
+press A 2 40
+press A 2 90
+press LEFT 2 20
+press A 2 120
+press A 2 60
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
 press A 2 120
 press A 2 60
 wait 2
@@ -2628,6 +2895,7 @@ hold DOWN 8
 wait 4
 wait 2
 hold LEFT 8
+repeat 3 press B 2 30
 wait 4
 wait 2
 hold LEFT 8
@@ -2668,6 +2936,9 @@ hold UP 8
 wait 4
 wait 2
 hold UP 8
+wait 2
+hold UP 16
+wait 4
 wait 4
 wait 2
 hold UP 8
@@ -2748,6 +3019,36 @@ wait 2
 hold UP 8
 wait 4
 wait 2
+repeat 12 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 21 press A 2 30
+press B 2 30
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 8
+wait 4
+wait 2
+hold UP 32
+wait 4
+wait 2
+hold UP 8
+wait 4
+wait 10
+press START 2 40
+press A 2 90
+press A 2 40
+press A 2 90
+press LEFT 2 20
+press A 2 120
+press A 2 60
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
 hold LEFT 8
 wait 4
 wait 2
@@ -2807,6 +3108,47 @@ wait 4
 wait 2
 hold UP 8
 wait 4
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press B 2 30
 wait 2
 hold UP 8
 wait 4
@@ -2815,11 +3157,110 @@ wait 2
 hold UP 16
 wait 20
 press A 2 60
-repeat 2 press B 2 30
-repeat 21 press A 2 30
+press B 2 30
+press B 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press RIGHT 2 20
 press DOWN 2 20
-repeat 52 press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press B 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press B 2 30
 wait 10
 press START 2 40
@@ -2828,6 +3269,906 @@ press DOWN 2 20
 press A 2 40
 press A 2 90
 press B 2 60
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press UP 2 20
 press B 2 40
 press B 2 40
@@ -2879,6 +4220,11 @@ press B 2 40
 press B 2 40
 press B 2 40
 press B 2 40
+press LEFT 2 20
+press A 2 30
+press UP 2 20
+repeat 34 press A 2 30
+press B 2 30
 # Fly to Mossdeep (1 up, 1 right), heal. Team Magma walks into the Space Center. 1F: a grunt and the stair
 # guard; 2F: YES to the three grunts (three battles in a row), potions, then Steven: three party members are
 # entered and the tag battle against Maxie and Tabitha is fought beside his Kagurai (the lead faints).
@@ -3082,6 +4428,20 @@ press B 2 30
 press A 2 30
 press A 2 30
 press A 2 30
+repeat 9 press A 2 30
+press B 2 30
+wait 2
+press RIGHT 3 20
+hold RIGHT 48
+wait 20
+press A 2 60
+press B 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press UP 2 20
+press A 2 60
+press B 2 30
 press A 2 30
 press A 2 30
 press A 2 30
@@ -3103,7 +4463,21 @@ press A 2 30
 press A 2 30
 press A 2 30
 press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press RIGHT 2 20
 press DOWN 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press A 2 30
 press A 2 30
 press A 2 30
@@ -3197,11 +4571,11 @@ press B 2 40
 press B 2 40
 press B 2 40
 press B 2 40
-press B 2 40
 wait 2
 hold UP 16
 wait 4
 hold UP 16
+wait 4
 wait 240
 repeat 3 press A 2 60
 press A 2 90
@@ -3448,6 +4822,7 @@ press B 2 30
 press B 2 30
 shot shots/t01_steven_tag_battle.png
 press A 2 30
+press RIGHT 2 20
 press DOWN 2 20
 press A 2 30
 press A 2 30
@@ -3490,31 +4865,72 @@ press A 2 30
 press A 2 30
 press A 2 30
 press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press LEFT 2 20
+press UP 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
 press RIGHT 2 20
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
+press A 2 90
+press A 2 40
+press A 2 90
+press A 2 120
 press A 2 30
 press A 2 30
 press A 2 30
@@ -3587,55 +5003,7 @@ press A 2 30
 press A 2 30
 press LEFT 2 20
 press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press DOWN 2 20
-press DOWN 2 20
-press DOWN 2 20
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
+press RIGHT 2 20
 press DOWN 2 20
 press A 2 30
 press A 2 30
@@ -3680,6 +5048,11 @@ press A 2 30
 press A 2 30
 press A 2 30
 press A 2 30
+press RIGHT 2 20
+press A 2 90
+press A 2 40
+press A 2 90
+press A 2 120
 press A 2 30
 press A 2 30
 press A 2 30
@@ -3690,6 +5063,99 @@ press A 2 30
 press A 2 30
 press A 2 30
 press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press LEFT 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
+press B 2 30
 press A 2 30
 press A 2 30
 press A 2 30
@@ -3833,6 +5299,20 @@ hold DOWN 16
 wait 200
 wait 2
 hold DOWN 160
+wait 10
+press START 2 40
+press A 2 90
+press A 2 40
+press A 2 90
+press LEFT 2 20
+press A 2 120
+press A 2 60
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
 wait 4
 wait 2
 hold LEFT 96
@@ -4233,7 +5713,6 @@ hold RIGHT 16
 hold LEFT 16
 hold RIGHT 16
 hold LEFT 16
-hold RIGHT 16
 hold LEFT 16
 hold RIGHT 16
 hold LEFT 16
@@ -4260,8 +5739,8 @@ hold LEFT 16
 hold RIGHT 16
 hold LEFT 16
 hold RIGHT 16
+hold LEFT 16
 repeat 3 press B 2 30
-hold RIGHT 16
 hold LEFT 16
 hold RIGHT 16
 hold LEFT 16
@@ -4270,17 +5749,65 @@ hold LEFT 16
 hold RIGHT 16
 hold LEFT 16
 hold RIGHT 16
-hold LEFT 16
-repeat 16 press A 2 30
-press RIGHT 2 20
-press DOWN 2 20
-repeat 17 press A 2 30
+repeat 35 press A 2 30
 press B 2 30
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
 hold RIGHT 16
 hold LEFT 16
 hold RIGHT 16
 hold LEFT 16
 hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+hold RIGHT 16
+hold LEFT 16
+repeat 32 press A 2 30
+press B 2 30
 hold LEFT 16
 hold RIGHT 16
 hold LEFT 16
@@ -4288,45 +5815,21 @@ hold RIGHT 16
 hold LEFT 16
 hold RIGHT 16
 repeat 15 press A 2 30
-wait 10
-press R 2 60
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
+press RIGHT 2 20
+press A 2 90
+press RIGHT 2 40
+press A 2 40
+press A 2 60
+repeat 36 press B 2 30
+wait 2
+hold RIGHT 56
+wait 4
+wait 2
+hold RIGHT 8
+wait 4
 wait 10
 press START 2 40
 press A 2 90
-press RIGHT 2 40
 press RIGHT 2 40
 repeat 3 press DOWN 2 20
 press A 2 40
@@ -4334,7 +5837,7 @@ press A 2 90
 press A 2 60
 press A 2 90
 press A 2 90
-repeat 3 press DOWN 2 20
+repeat 5 press DOWN 2 20
 press A 2 90
 press A 2 90
 press A 2 90
@@ -4360,6 +5863,49 @@ press B 2 40
 wait 2
 hold DOWN 8
 wait 4
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press B 2 30
 wait 2
 hold DOWN 8
 wait 4
@@ -4477,6 +6023,12 @@ wait 2
 hold DOWN 8
 wait 4
 wait 2
+wait 2
+hold LEFT 8
+wait 4
+wait 2
+hold LEFT 8
+wait 4
 hold DOWN 8
 wait 4
 wait 2
@@ -4517,6 +6069,9 @@ hold DOWN 8
 wait 4
 wait 2
 hold DOWN 8
+wait 2
+hold DOWN 8
+wait 4
 wait 4
 wait 2
 hold LEFT 8
@@ -4597,6 +6152,16 @@ wait 2
 hold LEFT 8
 wait 4
 wait 2
+repeat 12 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 21 press A 2 30
+press B 2 30
+wait 2
+hold LEFT 64
+wait 4
+repeat 33 press A 2 30
+press B 2 30
 hold LEFT 8
 wait 4
 wait 2
@@ -4637,6 +6202,9 @@ wait 2
 hold LEFT 8
 wait 4
 wait 2
+wait 2
+hold LEFT 8
+wait 4
 hold LEFT 8
 wait 4
 wait 2
@@ -4683,6 +6251,43 @@ hold UP 16
 hold DOWN 16
 hold UP 16
 hold DOWN 16
+repeat 15 press A 2 30
+press A 2 30
+press RIGHT 2 20
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+press A 2 30
+wait 2
+press UP 3 20
+hold UP 16
 repeat 15 press A 2 30
 press A 2 30
 press RIGHT 2 20
@@ -4797,6 +6402,12 @@ wait 2
 hold DOWN 8
 wait 4
 wait 2
+wait 2
+hold RIGHT 8
+wait 4
+wait 2
+hold RIGHT 8
+wait 4
 hold DOWN 8
 wait 4
 wait 2
@@ -4837,6 +6448,15 @@ hold RIGHT 8
 wait 4
 wait 2
 hold RIGHT 8
+wait 2
+hold DOWN 8
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 8
+wait 4
 wait 4
 wait 2
 hold RIGHT 8
@@ -5356,6 +6976,13 @@ repeat 5 press B 2 30
 repeat 24 press A 2 30
 press RIGHT 2 20
 repeat 31 press A 2 30
+repeat 2 press A 2 30
+press B 2 30
+wait 4
+repeat 5 press B 2 30
+repeat 24 press A 2 30
+press RIGHT 2 20
+repeat 31 press A 2 30
 press B 2 30
 wait 2
 hold LEFT 16
@@ -5676,46 +7303,20 @@ press B 2 30
 press B 2 30
 press B 2 30
 press B 2 30
+press LEFT 2 20
+press A 2 30
+press UP 2 20
+repeat 23 press A 2 30
 press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-shot shots/t02_shelly_battle.png
+wait 2
+press RIGHT 3 20
+hold RIGHT 16
+hold UP 16
+repeat 7 press B 2 30
 press A 2 30
 press DOWN 2 20
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
+repeat 30 press A 2 30
+shot shots/t02_shelly_battle.png
 press A 2 30
 press A 2 30
 press A 2 30
@@ -5797,6 +7398,54 @@ wait 2
 hold UP 16
 wait 4
 wait 2
+repeat 14 press A 2 30
+press B 2 30
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold RIGHT 16
+wait 4
+wait 2
+hold UP 16
+wait 120
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold LEFT 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 2
+hold UP 16
+wait 4
+wait 10
+press START 2 40
+press A 2 90
+press A 2 40
+press A 2 90
+press LEFT 2 20
+press A 2 120
+press A 2 60
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
 hold UP 16
 wait 4
 wait 2
@@ -6037,6 +7686,9 @@ wait 2
 hold DOWN 16
 wait 4
 wait 2
+hold DOWN 16
+hold RIGHT 32
+hold DOWN 16
 hold RIGHT 16
 wait 4
 wait 2
@@ -6077,301 +7729,31 @@ press B 2 30
 press B 2 30
 press B 2 30
 press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
+repeat 35 press B 2 30
 shot shots/t03_archie_battle.png
 press A 2 30
-press DOWN 2 20
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
 press RIGHT 2 20
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
+press DOWN 2 20
+repeat 26 press A 2 30
+press LEFT 2 20
+press UP 2 20
+repeat 43 press A 2 30
+press RIGHT 2 20
+press A 2 90
+press A 2 40
+press A 2 90
+press A 2 120
+repeat 15 press A 2 30
 press LEFT 2 20
 press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 32 press A 2 30
+repeat 31 press B 2 30
 shot shots/t04_sea_legend_wakes.png
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press A 2 30
-press A 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
+repeat 65 press B 2 30
+repeat 2 press A 2 30
+repeat 74 press B 2 30
 # Fly to Mossdeep (4 up), heal, 15 more Hyper Potions. Surf to Route 126, Dive under the crater and surface in
 # Sootopolis: the two legendaries fight on the water (on the map, no cinematic). Steven leads the way to the
 # Cave of Origin; Wallace is told the LEGEND_SKY role is at the SKY PILLAR.
@@ -7665,6 +9047,11 @@ wait 2
 hold DOWN 16
 wait 4
 wait 2
+repeat 16 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 5 press A 2 30
+press B 2 30
 hold DOWN 16
 wait 4
 wait 2
@@ -8345,6 +9732,8 @@ press B 2 30
 wait 2
 hold LEFT 8
 wait 4
+repeat 9 press A 2 30
+press B 2 30
 wait 2
 hold LEFT 8
 wait 4
@@ -8385,6 +9774,9 @@ wait 2
 hold LEFT 8
 wait 4
 wait 2
+wait 2
+hold LEFT 8
+wait 4
 hold LEFT 8
 wait 4
 wait 2
@@ -8625,6 +10017,27 @@ hold LEFT 8
 wait 4
 wait 2
 hold LEFT 8
+wait 2
+hold LEFT 8
+wait 4
+repeat 16 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 20 press A 2 30
+press B 2 30
+wait 10
+press START 2 40
+press A 2 90
+press A 2 40
+press A 2 90
+press LEFT 2 20
+press A 2 120
+press A 2 60
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
+press B 2 40
 wait 4
 wait 2
 hold LEFT 8
@@ -8705,6 +10118,18 @@ hold LEFT 8
 wait 4
 wait 2
 hold LEFT 8
+repeat 6 press B 2 30
+repeat 20 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 62 press A 2 30
+press B 2 30
+wait 2
+hold UP 8
+wait 4
+wait 2
+hold UP 8
+wait 4
 wait 4
 repeat 6 press B 2 30
 repeat 20 press A 2 30
@@ -8745,6 +10170,12 @@ hold LEFT 8
 wait 4
 wait 2
 hold LEFT 8
+wait 2
+hold UP 8
+wait 4
+wait 2
+hold UP 8
+wait 4
 wait 4
 wait 2
 hold LEFT 8
@@ -8785,6 +10216,18 @@ wait 2
 hold LEFT 136
 wait 4
 wait 2
+repeat 5 press B 2 30
+repeat 20 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 28 press A 2 30
+press B 2 30
+wait 2
+hold LEFT 56
+wait 4
+wait 2
+hold LEFT 8
+wait 4
 hold LEFT 32
 wait 4
 wait 2
@@ -9092,29 +10535,7 @@ press A 2 60
 wait 300
 wait 550
 shot shots/t06_sky_legend_arrives.png
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
+repeat 23 press B 2 40
 press B 2 40
 press B 2 40
 press B 2 40
@@ -9492,271 +10913,33 @@ press B 2 40
 press B 2 40
 press B 2 40
 press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
-press B 2 40
+repeat 20 press B 2 30
 shot shots/t07_juan_battle.png
 press A 2 30
-press DOWN 2 20
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
+press UP 2 20
 press RIGHT 2 20
 press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
+repeat 31 press B 2 30
 press A 2 30
 press LEFT 2 20
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
+repeat 24 press A 2 30
+press RIGHT 2 20
+press DOWN 2 20
+repeat 48 press A 2 30
+press LEFT 2 20
+press UP 2 20
+repeat 23 press A 2 30
 press RIGHT 2 20
 press A 2 90
 press A 2 40
 press A 2 90
 press A 2 120
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
+repeat 18 press A 2 30
 press LEFT 2 20
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
 press A 2 30
 press RIGHT 2 20
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press LEFT 2 20
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press A 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
-press B 2 30
+press DOWN 2 20
+repeat 42 press A 2 30
+repeat 40 press B 2 30
 shot shots/t08_rain_badge.png
+repeat 6 press B 2 30
