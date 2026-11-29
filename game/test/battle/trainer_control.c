@@ -319,3 +319,20 @@ TEST("CreateNPCTrainerPartyForTrainer generates default moves if no moves are sp
     EXPECT(GetMonData(&testParty[0], MON_DATA_MOVE1) != MOVE_NONE);
     Free(testParty);
 }
+
+// oddex: the seed hashed the party pointer too, so every change of the ROM's layout re-rolled the genders
+TEST("Trainer seeds do not depend on where the party is stored in the ROM")
+{
+    struct Trainer here = *GetTrainerStructFromId(3), moved = here;
+    struct TrainerGenerator a, b;
+    rng_value_t seedA, seedB;
+
+    moved.party = here.party + 1;   // the same trainer after the layout moved
+    seedA = GeneratePartySeed(&here);
+    seedB = GeneratePartySeed(&moved);
+    EXPECT_EQ(LocalRandom32(&seedA), LocalRandom32(&seedB));
+    MakePartnerGenerator(&a, &here);
+    MakePartnerGenerator(&b, &moved);
+    EXPECT_EQ(LocalRandom32(&a.localRngState), LocalRandom32(&b.localRngState));
+    EXPECT_EQ(HashTrainer(&here), HashTrainer(&moved));   // the pool seed too (trainer_pools.c)
+}

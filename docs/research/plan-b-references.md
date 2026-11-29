@@ -1269,6 +1269,10 @@ Fly 的地圖游標：Route 125 → Mossdeep 是下 1；Route 127 → Mossdeep �
   - 之後：版面或圖檔讓某一格變慢不會再錯開路線。圖的張數、對話長度、事件內容這類真的改變邏輯格數的改動，當然還是會。
 - C. 不改：每個會動版面的批次預留一次重新同步；美術盡量併成一批再同步。
 
+**決定和結果**（David，2026-11-29）：A 現在做；B 先做可行性實驗、不進 develop，真的要做就跟換開機動畫放在同一次全部重錄；在那之前照 C。
+- A 做完了：`HashTrainer()`（`src/trainer_util.c`）先把 `party` 清成 0 再算 CRC，`GeneratePartySeed`、`MakePartnerGenerator`、`GetPoolSeed` 三處共用。測試在 `game/test/battle/trainer_control.c`（「Trainer seeds do not depend on where the party is stored in the ROM」），用上游的測試框架跑：`cd game && make check TESTS="Trainer seeds"`（另外編一份測試用的 ROM，約 2 分鐘；不在 `check-oddex` 裡）。修正前這個測試會失敗。
+- `resync.py prepare`（舊 ROM = develop 8faff07b，新 ROM = 修正後）對 `to_league` 整條路線 1406 段全部「no difference」，不用重新同步。17 張截圖不同，每一張都只差對手名字旁邊 5×8 像素的性別符號（24 個像素），逐張看過後更新基準：d02、d08、m03、m04、m05、m06、m10、v04、w01、w03、w08、w09、s03、t01、l01、l02、l06。
+
 **建議**：A 隨時可以做，成本低，但請不要期待它能減少重新同步。B 才對得上這次的原因，代價是全部重錄一次，所以跟「本來就要整段重錄」的時機（換掉開機動畫）放在一起做；在那之前用 C。B 動的是上游的主迴圈和驗收用的執行器，要先做一個小實驗確認可行（同一支腳本在新舊 ROM 上逐格比對）再決定。
 
 ## 14. 第 6 步第九段：Juan 之後 → Wallace（殿堂）

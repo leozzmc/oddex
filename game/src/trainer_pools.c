@@ -5,6 +5,7 @@
 #include "pokemon.h"
 #include "random.h"
 #include "trainer_pools.h"
+#include "trainer_util.h"
 #include "constants/battle.h"
 #include "constants/battle_ai.h"
 #include "constants/items.h"
@@ -249,7 +250,7 @@ static u32 GetPoolSeed(const struct Trainer *trainer)
         seed = B_POOL_SETTING_FIXED_SEED;
     else
         seed = READ_OTID_FROM_SAVE;
-    seed ^= (u32)trainer;
+    seed ^= HashTrainer(trainer);   // oddex: not its address, which moves with the ROM's layout
     return seed;
 }
 

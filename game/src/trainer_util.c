@@ -10,9 +10,20 @@
 #include "constants/battle_ai.h"
 #include "constants/pokeball.h"
 
+// oddex: the trainer's data without its party pointer. A pointer is a ROM address: hashing it re-rolled every
+// trainer's seed (and so the genders) whenever art or data moved the ROM's layout.
+u32 HashTrainer(const struct Trainer *trainer)
+{
+    struct Trainer copy;
+
+    memcpy(&copy, trainer, sizeof(copy));
+    copy.party = NULL;
+    return Crc32B((const u8 *)&copy, sizeof(copy));
+}
+
 rng_value_t GeneratePartySeed(const struct Trainer *trainer)
 {
-    u32 seed = Crc32B((const u8 *)trainer, sizeof(struct Trainer)) ^ READ_OTID_FROM_SAVE;
+    u32 seed = HashTrainer(trainer) ^ READ_OTID_FROM_SAVE;
     return LocalRandomSeed(seed);
 }
 
@@ -115,7 +126,7 @@ void MakePartnerGenerator(struct TrainerGenerator *trainerGen, const struct Trai
     trainerGen->isFrontier = FALSE;
     StringCopyN(trainerGen->name, partner->trainerName, TRAINER_NAME_LENGTH + 1);
     trainerGen->trainerClass = partner->trainerClass;
-    otID = Crc32B((const u8 *)partner, sizeof(struct Trainer));
+    otID = HashTrainer(partner);
     trainerGen->otID = OTID_STRUCT_PRESET(otID);
     trainerGen->localRngState = LocalRandomSeed(otID);
 }
