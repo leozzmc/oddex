@@ -31,6 +31,12 @@ class ResyncTest(unittest.TestCase):
         self.assertFalse(R.accept(("Route110", 4, 33, True, 30, 50), old, 50, True, hp=0))  # the lead fainted
         self.assertFalse(R.accept(("Route110", 4, 33, True, 30, 50), old, 50, True, party=(4, 5)))  # a catch missed
 
+    def test_needed_trainers(self):
+        end = ("M", 1, 1, True, 44, 142)
+        self.assertEqual(R.needed(end, ("M", 0, 0, True, 44, 141), ("M", 0, 0, True, 44, 143)), 144)   # one more
+        # Started mid-battle: the new run had already won it at the chunk boundary.
+        self.assertEqual(R.needed(end, ("M", 0, 0, False, 44, 141), ("M", 0, 0, False, 44, 144)), 144)
+
     def test_assemble_keeps_unchanged_text_and_replaces_chunks(self):
         ch = R.flatten("b.txt", self.d)
         same = R.assemble(ch, {k: [l for _, l in c["lines"]] for k, c in enumerate(ch)}, 1, self.d)

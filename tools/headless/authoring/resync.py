@@ -69,6 +69,15 @@ def accept(new, old, need, old_free, hp=1, party=(1, 1)):
             and party[0] >= party[1])
 
 
+def needed(old_end, old_start, new_start):
+    """Trainers the new run must have beaten by the end of a chunk: as many more as the old run beat in it.
+    A chunk that starts inside an interaction only has to catch up with the old total: the battle the
+    old run won in this chunk may already be won on the new run (its flag set, the closing text still up)."""
+    if not old_start[3]:
+        return max(old_end[5], new_start[5])
+    return old_end[5] - old_start[5] + new_start[5]
+
+
 # The bag's first item (ITEMS pocket) on the lead, as the recorded routes do it (START cursor on BAG).
 POTION = ["wait 10", "press START 2 40", "press A 2 90", "press A 2 40", "press A 2 90", "press LEFT 2 20",
           "press A 2 120", "press A 2 60"]
@@ -218,7 +227,7 @@ def main():
         lines = [l for _, l in chunks[k]["lines"]]
         cmds, shots = [l for l in lines if not l.startswith("shot")], [l for l in lines if l.startswith("shot")]
         ss, old = start_of(k), sigs[k]
-        need = old[5] - (sigs[k - 1][5] if k else 0) + nsig(ss)[5]
+        need = needed(old, sigs[k - 1] if k else (None, 0, 0, True, 0, 0), nsig(ss))
         def lead_hp(e):
             return W["read"](W["state"](e), G["SYMS"]["gParties"] + 86, "<HH")  # hp, maxHP
 
