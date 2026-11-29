@@ -1,5 +1,8 @@
 enum
 {
+    PAGE_ODDEX,            // oddex: three pages of our own before the original game's credits
+    PAGE_ODDEX_CREATED_BY,
+    PAGE_ODDEX_BUILT_ON,
     PAGE_TITLE,
     PAGE_DIRECTOR,
     PAGE_ART_DIRECTOR,
@@ -63,6 +66,15 @@ enum
 #define ENTRIES_PER_PAGE 5
 
 static const u8 sCreditsText_EmptyString[]                    = _("");
+// oddex: no real names here. sCreditsText_OddexTeam is the one line to change if the team gets another name.
+static const u8 sCreditsText_Oddex[]                          = _("ODDEX");
+static const u8 sCreditsText_OddexFanGame[]                   = _("A FAN GAME, NOT OFFICIAL");
+static const u8 sCreditsText_OddexCreatedBy[]                 = _("Created by");
+static const u8 sCreditsText_OddexTeam[]                      = _("ODDEX TEAM");
+static const u8 sCreditsText_OddexBuiltOn[]                   = _("Built on");
+static const u8 sCreditsText_OddexPokeemerald[]               = _("pokeemerald (pret)");
+static const u8 sCreditsText_OddexExpansion[]                 = _("pokeemerald-expansion (RHH)");
+static const u8 sCreditsText_OddexOriginalGame[]              = _("Original game");
 static const u8 sCreditsText_PkmnEmeraldVersion[]             = _("POKéMON EMERALD VERSION");
 static const u8 sCreditsText_Credits[]                        = _("Credits");
 static const u8 sCreditsText_ExecutiveDirector[]              = _("Executive Director");
@@ -222,6 +234,14 @@ static const u8 sCreditsText_NicolaPrattBarlow[]              = _("Nicola Pratt-
 static const u8 sCreditsText_ShellieDow[]                     = _("Shellie Dow");
 static const u8 sCreditsText_ErikJohnson[]                    = _("Erik Johnson");
 static const struct CreditsEntry sCreditsEntry_EmptyString                      = { 0, FALSE, sCreditsText_EmptyString};
+static const struct CreditsEntry sCreditsEntry_Oddex                            = {11,  TRUE, sCreditsText_Oddex};
+static const struct CreditsEntry sCreditsEntry_OddexFanGame                     = {11, FALSE, sCreditsText_OddexFanGame};
+static const struct CreditsEntry sCreditsEntry_OddexCreatedBy                   = {11,  TRUE, sCreditsText_OddexCreatedBy};
+static const struct CreditsEntry sCreditsEntry_OddexTeam                        = {11, FALSE, sCreditsText_OddexTeam};
+static const struct CreditsEntry sCreditsEntry_OddexBuiltOn                     = {11,  TRUE, sCreditsText_OddexBuiltOn};
+static const struct CreditsEntry sCreditsEntry_OddexPokeemerald                 = {11, FALSE, sCreditsText_OddexPokeemerald};
+static const struct CreditsEntry sCreditsEntry_OddexExpansion                   = {11, FALSE, sCreditsText_OddexExpansion};
+static const struct CreditsEntry sCreditsEntry_OddexOriginalGame                = {11,  TRUE, sCreditsText_OddexOriginalGame};
 static const struct CreditsEntry sCreditsEntry_PkmnEmeraldVersion               = { 7,  TRUE, sCreditsText_PkmnEmeraldVersion};
 static const struct CreditsEntry sCreditsEntry_Credits                          = {11,  TRUE, sCreditsText_Credits};
 static const struct CreditsEntry sCreditsEntry_ExecutiveDirector                = { 8,  TRUE, sCreditsText_ExecutiveDirector};
@@ -384,11 +404,32 @@ static const struct CreditsEntry sCreditsEntry_ErikJohnson                      
 #define _ &sCreditsEntry_EmptyString
 static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][ENTRIES_PER_PAGE] =
 {
+    [PAGE_ODDEX] = {
+        _,
+        &sCreditsEntry_Oddex,
+        &sCreditsEntry_OddexFanGame,
+        _,
+        _
+    },
+    [PAGE_ODDEX_CREATED_BY] = {
+        _,
+        &sCreditsEntry_OddexCreatedBy,
+        &sCreditsEntry_OddexTeam,
+        _,
+        _
+    },
+    [PAGE_ODDEX_BUILT_ON] = {
+        _,
+        &sCreditsEntry_OddexBuiltOn,
+        &sCreditsEntry_OddexPokeemerald,
+        &sCreditsEntry_OddexExpansion,
+        _
+    },
     [PAGE_TITLE] = {
         _,
+        &sCreditsEntry_OddexOriginalGame,
         &sCreditsEntry_PkmnEmeraldVersion,
         &sCreditsEntry_Credits,
-        _,
         _
     },
     [PAGE_DIRECTOR] = {

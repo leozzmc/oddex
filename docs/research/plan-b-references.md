@@ -1398,7 +1398,9 @@ Wallace 的打法（逐回合）：他有四瓶 Full Restore，角色的 HP 低�
 
 片尾和重置：
 - 片尾約 18000 影格。角色圖只會抽圖鑑裡抓過的和御三家，這次出現的都是原創角色，沒有原版、也沒有空白（`SPECIES_NONE`）。
-- 片尾的文字還是原版的製作人員名單（Game Freak 的人名），這不在角色遷移的範圍內，要不要改是另一個決定。
+- 片尾的名單（使用者的決定，2026-11-30）：原版名單全部保留，前面加三頁我們自己的：「ODDEX／A FAN GAME, NOT OFFICIAL」、「Created by／ODDEX TEAM」、「Built on／pokeemerald (pret)／pokeemerald-expansion (RHH)」；原版的標題頁改成「Original game／POKéMON EMERALD VERSION／Credits」。資料在 `game/src/data/credits.h`，不寫任何真名；團隊名稱是獨立的一行 `sCreditsText_OddexTeam`，要換名字只改它。
+  - 頁數 57 → 60。過場的切換點是 `PAGE_COUNT / 9`（`credits.c` 的 `PAGE_INTERVAL`），57 和 60 除出來都是 6，所以九段過場（五段騎車、四段角色）的切換頁碼不變，只有最後一段夜晚騎車多了三頁的長度。逐段截圖確認過，最後一段完整播完才進「THE END」。之後再加頁要注意：到 63 頁間隔會變成 7。
+  - 片尾總長幾乎不變（重置從第 30 個 `wait 600` 的中段移到接近結尾），所以重置後要多等 300 影格、標題畫面多按一次 A 才到 CONTINUE。`resync.py prepare` 對整條路線是「no difference」，片尾之前都沒有變。新增三張截圖 l12–l14（三頁各一張），l09、l10 因為角色下面的名單往後移了三頁而更新。
 - 片尾最後遊戲會 `SoftReset`。無頭執行器加了 `expect-reset` 指令：允許接下來的一次重置，到腳本結束都沒有重置則照樣輸出 `ODDEX_RESET`（測試在 `tools/oddex/test_runner.py`，用遊戲自己的 A+B+START+SELECT 重置）。重置後大約 12 影格計數器會再歸零一次，所以預期的重置之後 60 影格內不再檢查。
 - 重置後先播開機動畫（還是原版的，有原版角色），按 A 跳過，到標題再按 A 進 CONTINUE 選單（PLAYER、TIME 13:09、POKéDEX 8、BADGES 8），腳本停在這裡。
 

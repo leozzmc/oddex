@@ -5463,8 +5463,15 @@ shot shots/l08_hall_of_fame_record.png
 press A 2 40
 press A 2 40
 press A 2 40
-# the credits (about 18000 frames), the game's own reset, the title screen, CONTINUE
-wait 600
+# the credits: our own three pages first (ODDEX, Created by, Built on), then the original game's; about
+# 18000 frames, the game's own reset, the intro and title screens, CONTINUE
+wait 150
+shot shots/l12_credits_oddex.png
+wait 150
+shot shots/l13_credits_created_by.png
+wait 180
+shot shots/l14_credits_built_on.png
+wait 120
 wait 600
 shot shots/l09_credits_creatures.png
 wait 600
@@ -5497,10 +5504,12 @@ wait 600
 wait 600
 expect-reset
 wait 600
-wait 60
+wait 360
 press A 2 60
 press A 2 60
 wait 300
+press A 2 60
+wait 120
 press A 2 60
 wait 120
 shot shots/l11_continue_menu.png
