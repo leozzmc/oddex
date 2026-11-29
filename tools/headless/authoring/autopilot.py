@@ -40,6 +40,7 @@ MAX_BATTLE_PRESSES = 600  # a battle longer than this is stuck (e.g. slot 1 out 
 DIALOG_B = 15      # B presses when a move went nowhere outside battle
 GRIND_MIN_HP = int(os.environ.get("GRIND_MIN_HP", "35"))  # grind pauses below this HP percent
 MIN_HP = int(os.environ.get("AP_MIN_HP", "0"))  # walk stops below this HP percent (0: never)
+BATTLE_POTION = int(os.environ.get("AP_BATTLE_POTION", "0"))  # in battle, heal the lead below this HP percent (0: never)
 MAX_STEPS = int(os.environ.get("AP_MAX_STEPS", "20000"))  # units per run; a real route needs far fewer
 NO_PROGRESS = 100  # same command at the same position this many times in a row outside battle
 LOCKED_WAITS = 3   # waits on a grind tile with controls locked before B clears the message
@@ -162,6 +163,23 @@ def battle_stat(st, battler, offset, stage_index):
     value = W["read"](st, base + offset, "<H")[0]
     stage = W["read"](st, base + 24 + stage_index, "<b")[0] - 6
     return value * (2 + max(stage, 0)) / (2 + max(-stage, 0))
+
+
+def healing_items():
+    """Item ids the battle driver may use from the bag's first slot (include/constants/items.h)."""
+    text = open(os.path.join(os.path.dirname(ROM), "include/constants/items.h")).read()
+    return {int(v) for n, v in re.findall(r"ITEM_(\w+) = (\d+),", text)
+            if n in ("POTION", "SUPER_POTION", "HYPER_POTION", "MAX_POTION", "FULL_RESTORE")}
+
+
+def wants_potion(st):
+    """AP_BATTLE_POTION: our battler is up but under that HP percent, and the ITEMS pocket starts with a
+    healing item (the recorded routes keep one there)."""
+    if not BATTLE_POTION:
+        return False
+    hp, mx = W["read"](st, SYMS["gBattleMons"] + 42, "<HxxH")
+    slots = W["read"](st, SYMS["gBagPockets"], "<I")[0]
+    return 0 < hp * 100 < BATTLE_POTION * mx and W["read"](st, slots, "<H")[0] in healing_items()
 
 
 def disabled_move(word):
@@ -399,6 +417,12 @@ def evo_states():
 TASK_SIZE, NUM_TASKS = 40, 16  # struct Task: func, isActive, prev, next, priority, s16 data[16]
 
 
+def task_running(st, func):
+    """True while a task runs the named function."""
+    return any(f & ~1 == SYMS[func] & ~1 and active
+               for f, active in (W["read"](st, SYMS["gTasks"] + TASK_SIZE * i, "<IB") for i in range(NUM_TASKS)))
+
+
 def evo_at_learn_prompt(st):
     """True while the evolution scene shows "delete a move to make room for ...?" with YES/NO."""
     replace, yes_no = evo_states()
@@ -425,7 +449,18 @@ def battle_press(ss):
         if evo_at_learn_prompt(st) and slot_to_forget(st) is None:
             return "press B 2 30"
         return "press A 2 30"
+    lo, hi = text_range("item_menu.o")
+    if lo <= cb2 < hi and wants_potion(st):
+        # The bag, opened below: to the ITEMS pocket's first item, A on it, A on USE.
+        pocket = W["read"](st, SYMS["gBagPosition"] + 5, "<B")[0]
+        cursor, scroll = W["read"](st, SYMS["gBagPosition"] + 8, "<H")[0], W["read"](st, SYMS["gBagPosition"] + 18, "<H")[0]
+        return "press LEFT 2 30" if pocket else "press UP 2 20" if cursor or scroll else "press A 2 40"
     lo, hi = text_range("party_menu.o")
+    if lo <= cb2 < hi and W["read"](st, SYMS["gPartyMenu"] + 11, "<B")[0] == 3 and wants_potion(st):
+        # PARTY_ACTION_USE_ITEM: the potion goes to our battler.
+        cur = W["read"](st, SYMS["gPartyMenu"] + 9, "<b")[0]
+        to = W["read"](st, SYMS["gBattlerPartyIndexes"], "<H")[0]
+        return "press A 2 40" if cur == to else ("press DOWN 2 20" if cur < to else "press UP 2 20")
     if lo <= cb2 < hi:
         # The party menu in battle. With every battler of ours standing it came from "Will you
         # switch?" after a knockout (asked once the party has a second member): B backs out. With
@@ -443,6 +478,8 @@ def battle_press(ss):
         cur = W["read"](st, SYMS["gPartyMenu"] + 9, "<b")[0]  # slotId
         if pick is None or cur == pick:
             return "press A 2 30"  # A opens the slot's menu, A again sends it out
+        if task_running(st, "Task_HandleSelectionMenuInput"):
+            return "press B 2 30"  # a slot's menu is open on the wrong slot: UP/DOWN would only move inside it
         return "press DOWN 2 20" if cur < pick else "press UP 2 20"
     lo, hi = text_range("pokemon_summary_screen.o")
     if lo <= cb2 < hi:
@@ -461,7 +498,7 @@ def battle_press(ss):
     if func == player_choose_action():
         # Action menu: Battle (0) / Bag (1) / Pokemon (2) / Run (3) in a 2x2 grid.
         cur = W["read"](st, SYMS["gActionSelectionCursor"], "<B")[0] & 3
-        to = 3 if should_flee(st) else 0
+        to = 3 if should_flee(st) else 1 if wants_potion(st) else 0
         if to % 2 != cur % 2:
             return "press RIGHT 2 20" if to % 2 else "press LEFT 2 20"
         if to // 2 != cur // 2:

@@ -61,9 +61,17 @@ def flatten(script, sdir=SCRIPTS):
     return [c for c in chunks if c["lines"]]
 
 
-def accept(new, old, need, old_free):
-    """new/old: (map, x, y, free, level, trainers); need: trainers the new run must have by now."""
-    return new[:3] == old[:3] and (new[3] or not old_free) and new[4] >= old[4] and new[5] >= need
+def accept(new, old, need, old_free, hp=1, party=(1, 1)):
+    """new/old: (map, x, y, free, level, trainers); need: trainers the new run must have by now; hp: the
+    lead's HP on the new run (a chunk that leaves it fainted is not accepted: the next battle is lost);
+    party: (new, old) party sizes (a catch the new run missed costs an HM carrier later)."""
+    return (new[:3] == old[:3] and (new[3] or not old_free) and new[4] >= old[4] and new[5] >= need and hp > 0
+            and party[0] >= party[1])
+
+
+# The bag's first item (ITEMS pocket) on the lead, as the recorded routes do it (START cursor on BAG).
+POTION = ["wait 10", "press START 2 40", "press A 2 90", "press A 2 40", "press A 2 90", "press LEFT 2 20",
+          "press A 2 120", "press A 2 60"]
 
 
 def assemble(chunks, texts, first, sdir=SCRIPTS):
@@ -203,7 +211,7 @@ def main():
                 return k
         return len(chunks)
     k0 = int(ARGV[2]) if len(ARGV) > 2 else first_diff()
-    osig = sigfn(meta["old_game"])
+    osig, old_syms = sigfn(meta["old_game"]), game_syms(meta["old_game"])
     for k in range(k0, len(chunks)):
         if os.path.exists(f"{work}/res/cp{k:04d}.ss") and os.path.exists(f"{work}/res/chunk{k:04d}.txt"):
             continue  # fixed by hand or an earlier run
@@ -211,7 +219,33 @@ def main():
         cmds, shots = [l for l in lines if not l.startswith("shot")], [l for l in lines if l.startswith("shot")]
         ss, old = start_of(k), sigs[k]
         need = old[5] - (sigs[k - 1][5] if k else 0) + nsig(ss)[5]
-        ok = lambda e: e and accept(nsig(e), old, need, old[3])
+        def lead_hp(e):
+            return W["read"](W["state"](e), G["SYMS"]["gParties"] + 86, "<HH")  # hp, maxHP
+
+        def heal(e):
+            """Potions while the lead is under 60% and the player is free (the new RNG can cost more HP than
+            the old run's own potion stops cover); ([commands], state)."""
+            extra = []
+            for i in range(3):
+                hp, mx = lead_hp(e)
+                if not nsig(e)[3] or not hp or hp * 100 >= 60 * mx:
+                    break
+                cur, c = f"{tag}_h{i}.ss", list(POTION); G["run"](e, c, cur)
+                for j in range(10):
+                    if nsig(cur)[3]:
+                        break
+                    nxt = f"{tag}_h{i}_{j}.ss"; G["run"](cur, ["press B 2 40"], nxt); cur = nxt; c.append("press B 2 40")
+                if not nsig(cur)[3] or lead_hp(cur)[0] <= hp or nsig(cur)[:3] != nsig(e)[:3]:
+                    break  # no potion there, or the menu was somewhere else: leave it
+                e, extra = cur, extra + c
+            return extra, e
+
+        def party(e, syms):
+            st = W["state"](e)
+            return sum(1 for i in range(6) if W["read"](st, syms["gParties"] + 100 * i + 84, "<B")[0])
+
+        sizes = lambda e: (party(e, G["SYMS"]), party(f"{work}/old/cp{k:04d}.ss", old_syms))
+        ok = lambda e: e and accept(nsig(e), old, need, old[3], lead_hp(e)[0], sizes(e))
         tag = f"{work}/res/k{k:04d}"
         replay = tag + "_replay.ss"; G["run"](ss, cmds, replay)
 
@@ -323,12 +357,16 @@ def main():
                 last = max([i for i, c in enumerate(cmds) if c.startswith("hold")], default=-1)
                 t = f"{tag}_tail.ss"; G["run"](end, cmds[last + 1:], t); end, out = t, out + cmds[last + 1:]
             if ok(end):
-                kept = lines if name == "replay" else out
+                extra, end = heal(end)
+                kept = (lines if name == "replay" else out) + extra
                 open(f"{work}/res/chunk{k:04d}.txt", "w").write(
                     (f"# resync {name}; shots dropped: {' '.join(s.split('/')[-1] for s in shots)}\n" if shots and name != "replay" else "")
                     + "\n".join(kept) + "\n")
                 subprocess.run(["cp", end, f"{work}/res/cp{k:04d}.ss"])
-                print(f"{name} {k} {nsig(end)}" + (f" SHOTS DROPPED {len(shots)}" if shots and name != "replay" else ""), flush=True)
+                print(f"{name} {k} {nsig(end)} hp {lead_hp(end)[0]}/{lead_hp(end)[1]}" + (" +potion" if extra else "")
+                      + (f" SHOTS DROPPED {len(shots)}" if shots and name != "replay" else ""), flush=True)
+                for junk in __import__("glob").glob(tag + "_*"):
+                    os.remove(junk)   # thousands of per-command states per chunk otherwise
                 break
         else:
             print(f"STUCK at chunk {k} ({chunks[k]['file']}:{chunks[k]['lines'][0][0] + 1}): old {old}, replay {nsig(replay)}")

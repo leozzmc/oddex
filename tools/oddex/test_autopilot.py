@@ -162,6 +162,10 @@ class AutopilotTest(unittest.TestCase):
         self.assertEqual(G["reflect_factor"](True, {"COUNTER", "YAWN"}), 1)
         self.assertLess(G["reflect_factor"](True, {"MIRROR_COAT"}), 1)
 
+    def test_healing_items_are_the_potions(self):
+        self.assertEqual(len(G["healing_items"]()), 5)
+        self.assertFalse(G["wants_potion"](None))  # off unless AP_BATTLE_POTION is set
+
     def test_disabled_move_bits(self):
         # Measured in Victory Road: Wood Hammer (452) under Disable, other volatile bits around it set.
         self.assertEqual(G["disabled_move"]((452 << 11) | 0x7FF | (1 << 21)), 452)

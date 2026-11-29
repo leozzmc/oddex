@@ -28,6 +28,8 @@ class ResyncTest(unittest.TestCase):
         self.assertFalse(R.accept(("Route110", 4, 33, True, 29, 50), old, 50, True))   # lower level
         self.assertFalse(R.accept(("Route110", 4, 33, False, 30, 50), old, 50, True))  # stuck in a message
         self.assertTrue(R.accept(("Route110", 4, 33, False, 30, 50), old[:3] + (False,) + old[4:], 50, False))
+        self.assertFalse(R.accept(("Route110", 4, 33, True, 30, 50), old, 50, True, hp=0))  # the lead fainted
+        self.assertFalse(R.accept(("Route110", 4, 33, True, 30, 50), old, 50, True, party=(4, 5)))  # a catch missed
 
     def test_assemble_keeps_unchanged_text_and_replaces_chunks(self):
         ch = R.flatten("b.txt", self.d)
