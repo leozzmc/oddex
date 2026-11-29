@@ -45,6 +45,13 @@ class ResyncTest(unittest.TestCase):
         self.assertEqual(new["b.txt"], "# b\ninclude a.txt\nwait 9\n# part two\nhold UP 1\n")
         self.assertNotIn("a.txt", new)
 
+    def test_assemble_refuses_a_script_that_was_already_assembled(self):
+        ch = R.flatten("b.txt", self.d)
+        new = R.assemble(ch, {1: ["wait 9", "wait 9"], 2: ["hold UP 1"], 3: []}, 1, self.d)
+        open(os.path.join(self.d, "b.txt"), "w").write(new["b.txt"])
+        with self.assertRaises(SystemExit):   # the line numbers in the chunks no longer fit
+            R.assemble(ch, {1: ["wait 9"], 2: ["hold UP 1"], 3: []}, 1, self.d)
+
 
 if __name__ == "__main__":
     unittest.main()

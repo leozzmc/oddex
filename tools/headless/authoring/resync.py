@@ -89,7 +89,11 @@ def assemble(chunks, texts, first, sdir=SCRIPTS):
     out = {}
     for name in sorted({c["file"] for c in chunks[first:]}):
         res, done = [], set()
-        for i, l in enumerate(open(os.path.join(sdir, name)).read().split("\n")):
+        lines = open(os.path.join(sdir, name)).read().split("\n")
+        # the chunks hold line numbers of the script as prepared: a second assemble would splice the wrong lines
+        if any(c["file"] == name and (i >= len(lines) or lines[i] != t) for c in chunks for i, t in c["lines"]):
+            raise SystemExit(f"{name} is not the script `prepare` read (already assembled?): restore it, then assemble")
+        for i, l in enumerate(lines):
             k = owner.get((name, i))
             if k is None or k < first:
                 res.append(l)
