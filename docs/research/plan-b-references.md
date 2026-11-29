@@ -1177,6 +1177,7 @@ Fly 的地圖游標（每格一次方向鍵）：Mt. Pyre 山頂 → Lavaridge �
   - 主力 Grinarbor Lv57（HP 169）每隻 Yukijoro 都要兩下 Wood Hammer（每下約 38 的反作用力），對面一下是 120–159（Yukijoro Lv53 的 Blizzard 165–195），喝一瓶 Hyper Potion 補 120 剛好被打回來。實測：打倒 3 隻後剩 67/169，倒在第 4 隻。
   - 不練等的 Karabeki Lv42–44（HP 112–117，比 Glacia 每一隻都慢）：Ice Beam 144–184、Blizzard 147–240，還沒出手就倒；它的 Iron Head 對 Yukijoro 也要兩下。所以沒有實測。
   - 進化後的 Daibeki Lv50 算得過，但 Leaf Stone 只有 Route 124 的尋寶人用 Green Shard 換，不在路線上。
+- 這幾場（Tate & Liza、Glacia、Wallace）是重新同步時最脆弱的地方，每一處幾個時機裡有幾個成功列在 §13.7。
 - Juan：戰鬥中主力低於 60% 時喝一瓶 Hyper Potion（只喝了一瓶）。不喝的話贏是贏，但結束時只剩 24/152。Wood Hammer 的反作用力佔了損血的大半。David 接受這個做法（2026-11-24）：標準的目的是留餘裕，玩家本來就會喝藥，所以不用另外練一隻 Magaryu。
 - 沒有練第二隻：隊伍是滿的（主力、Haniwort、Terubozu，加上 Strength／Surf、Fly、Dive 三隻 HM 載具）。
 
@@ -1203,7 +1204,7 @@ Fly 的地圖游標：Route 125 → Mossdeep 是下 1；Route 127 → Mossdeep �
 
 ### 13.7 重新同步（2026-11-29：傳說大圖接線、地圖小圖朝向修正）
 
-接上 64×64 的傳說場景圖（`SeafloorCavern_Room9`、`MagmaHideout_4F`、`SkyPillar_Top`、`SootopolisCity` 的 `map.json`）加上 Mark 的朝向修正（`fix/ow-facing`）之後，訓練家的個體值種子跟著 ROM 版面變了，`to_mossdeep` 從 Route 120（第 781 段，共 1199 段）開始錯開。`OLD_GAME` 用接線前、朝向修正前的建置（5855afb1）。
+接上 64×64 的傳說場景圖（`SeafloorCavern_Room9`、`MagmaHideout_4F`、`SkyPillar_Top`、`SootopolisCity` 的 `map.json`）加上 Mark 的朝向修正（`fix/ow-facing`）之後，`to_mossdeep` 從 Route 120（第 781 段，共 1199 段）開始錯開。當時以為是訓練家的個體值種子跟著 ROM 版面變了；事後量過不是，是新 ROM 在某一格多花了一次 VBlank（見 §13.8）。`OLD_GAME` 用接線前、朝向修正前的建置（5855afb1）。
 
 驗收是五項：位置、等級、訓練家數、主力沒倒下、隊伍數量。自動通過的段落之外，手動重做的段落：
 
@@ -1233,12 +1234,42 @@ Fly 的地圖游標：Route 125 → Mossdeep 是下 1；Route 127 → Mossdeep �
 | Archie | 76/152 | Lv52 96/155，沒有人倒下（一瓶藥） | 符合 |
 | Juan | 89/152 | Lv52 106/155，沒有人倒下（一瓶藥） | 符合 |
 
+**重新同步時最脆弱的地方**（三場，David 2026-11-29 要求標出來；下次 ROM 一動先檢查這三場）：
+- Tate & Liza（`to_mossdeep`）：自動打法，沒有挑時機，但主力結束時 49/141，門檻是 47，只多 2 HP。傷害骰差一點就不達標。
+- Glacia（`to_league`，§14.5）：兩次「Wood Hammer 一下打倒 Yukijoro」是挑時機選到的，成功的時機分別是 4 個裡 1 個、12 個裡 3 個；最後一隻的 Crunch 一下打倒是 8 個裡 6 個。
+- Wallace（`to_league`，§14.5）：Umibozu 的 Toxic 沒命中是 8 個時機裡 3 個；最後一隻 Kumoryu 的收尾（Rock Smash 之後的 Crunch）是 6 個裡 3 個。
+
 這次學到的：
 - **選單游標會被記住**：START 選單、背包的口袋和游標、隊伍選單的游標都會留在上次的位置。重新產生的段落只要多開或少開一次選單（autopilot 在大地圖換招式會開 POKéMON），後面照舊按鍵的 Fly、喝藥、教招式就會按錯。手動段落要先截圖確認游標在哪。
 - 新亂數下受的傷比較多：Fortree 買的 20 瓶 Hyper Potion 在第 896 段用完，舊路線到 Mossdeep 還有 6 瓶。之後改個體種子或版面時，藥量要重新看。
 - `assemble` 只能對 `prepare` 讀到的那份腳本跑一次：段落記的是原始腳本的行號，對組過的腳本再跑會接錯行（這次因此多跑了一輪，路線在 Route 120 走偏）。現在會檢查並拒絕；要重組就先把腳本還原（`git checkout`）。
 - `endhp.py`（放在錄製目錄）：把一個段落逐指令重播，印出戰鬥結束後第一個大地圖狀態的 HP，用來記錄頭目戰的結果。
 - Seafloor Cavern 和 Magma Hideout 睡著的大圖在遠處會被畫面上緣切掉一部分，位置跟原版一樣，沒有改。
+
+### 13.8 路線為什麼會錯開，以及能做什麼（提案，2026-11-29，還沒有決定）
+
+**量到的事實**（舊 ROM = 5855afb1，新 ROM = 接線加朝向修正；兩邊跑同一支 `to_mossdeep`）：
+- 到第 779 段為止（約 200 萬影格、126 個訓練家），兩邊的主亂數 `gRngValue` 和 VBlank 計數完全相同。這段期間訓練家的種子其實已經全部不同了（`gTrainers` 位移 0x40，隊伍指標跟著動），所以**種子變了並沒有讓路線錯開**。
+- 錯開的地方是第 780 段第 21 個指令（Route 120 的 (27,46)，`hold RIGHT 240`，不在戰鬥裡）：第 8 個 VBlank 舊 ROM 的鏡頭開始捲動，新 ROM 晚一個 VBlank 才開始，之後邏輯一直慢一格。主亂數每個 VBlank 都前進一次（`VBlankIntr` 裡的 `AdvanceRandom()`，`src/main.c`），所以再過 17 個 VBlank、第一次有東西在不同的 VBlank 取亂數時，兩邊就分開了。
+- 也就是新 ROM 在那一格的運算多花了一次 VBlank（掉格）。朝向修正只改了 220 個圖檔的內容（沒有改程式），哪一筆讓那一格變慢沒有再追。
+- 之前的兩次：Winona 批（§11.5）是載入時間變了，同一類；League 批（§12.3）種子變了、8 張截圖的性別符號跟著變，但 950 段「no difference」，不用重新同步。到目前為止兩次重新同步都是時間造成的，沒有一次是種子造成的。
+
+**種子本身**（`src/trainer_util.c`，上游 expansion 的程式）：
+- `GeneratePartySeed` = 整個 `struct Trainer` 的 CRC32 再 XOR 玩家的 OT ID。`struct Trainer` 裡有隊伍的指標（ROM 位址），所以版面一動種子就變。`MakePartnerGenerator`（Steven 的隊友）和 `trainer_pools.c` 的 `GetPoolSeed`（直接用訓練家的位址；我們目前沒有用到 pool）是同樣的問題。
+- 種子在這個專案裡實際只影響**性別**：性格由隊伍資料指定（沒寫就是 Hardy），特性固定用第一格（`B_TRAINER_MON_RANDOM_ABILITY` 是 0），個體值來自隊伍資料，不會閃光。`trainers.party` 的 1825 隻沒有一隻指定性別，所以全部由種子決定。性別只在 Attract、Cute Charm、Rivalry 這類效果出現時才會改變戰鬥的走向。
+
+**選項**
+- A. 只修種子：算 CRC 之前把指標那一欄清成 0（或改用訓練家編號），三個地方，幾行。
+  - 存檔：不受影響。訓練家的隊伍是開戰時才產生的，不存進存檔。
+  - 改完那一次：所有沒指定性別的訓練家角色性別重抽一次，截圖裡的性別符號會變（一次，量級和 League 批的 8 張差不多或多一些）。路線大概不用重錄：這次種子全變、779 段都沒事。要用 `resync.py prepare` 確認，不是用猜的。
+  - 之後：美術或資料批次不會再讓性別符號變來變去。**但路線還是會因為時間錯開**，這個修法擋不住這次這種情況。
+- B. 讓腳本和亂數都只跟著「邏輯格」走：遊戲主迴圈每跑一圈加一的計數器、`AdvanceRandom()` 從 `VBlankIntr` 搬到主迴圈、無頭執行器的 `wait`／`press`／`hold` 改成數邏輯格。這樣掉一格不會改變腳本看到的遊戲。
+  - 存檔：不受影響。遊戲行為的差別只有「掉格時亂數不前進」。
+  - 改完那一次：亂數序列從開機就不同，**全部路線要重錄**（約 1340 段；照這次每 420 段 12 個手動段估計，35–45 個手動段，三場脆弱的頭目戰都要重打）。
+  - 之後：版面或圖檔讓某一格變慢不會再錯開路線。圖的張數、對話長度、事件內容這類真的改變邏輯格數的改動，當然還是會。
+- C. 不改：每個會動版面的批次預留一次重新同步；美術盡量併成一批再同步。
+
+**建議**：A 隨時可以做，成本低，但請不要期待它能減少重新同步。B 才對得上這次的原因，代價是全部重錄一次，所以跟「本來就要整段重錄」的時機（換掉開機動畫）放在一起做；在那之前用 C。B 動的是上游的主迴圈和驗收用的執行器，要先做一個小實驗確認可行（同一支腳本在新舊 ROM 上逐格比對）再決定。
 
 ## 14. 第 6 步第九段：Juan 之後 → Wallace（殿堂）
 
@@ -1319,13 +1350,13 @@ Glacia 的打法（逐回合，`turn.py`）：
 2. 主力剩 78：換 Kyokon 上場擋一下（倒下）→ 派 Utoghast → 這回合對後排的主力用 Hyper Potion（Utoghast 倒下）→ 主力滿血回場。**補一次血要賠兩隻隊友**，因為隊友每一隻都被一擊打倒。
 3. Yukijoro Lv52：Leaf Storm、Crunch（Glacia 用了 Full Restore）、Wood Hammer。
 4. 再一輪（Haniwort、Terubozu），主力滿血回場，Wood Hammer 一下打倒 Yukijoro Lv53，Crunch 一下打倒 Yukinba Lv52。
-- 靠時機選到的地方有兩處，要老實記下來：第 1 步和第 4 步的「一下打倒」各是 4 個和 12 個時機裡的 1 個和 3 個（`w:N` 在選單上多等幾格）。第 4 步常見的結果（12 個裡 7 個）是主力只剩 1–15 HP。也就是說這條線不是算得出來的固定結果，版面一動要重新找。
+- **重新同步時最脆弱的地方**（清單和數字也列在 §13.7）。靠時機選到的地方有兩處，要老實記下來：第 1 步和第 4 步的「一下打倒」各是 4 個和 12 個時機裡的 1 個和 3 個（`w:N` 在選單上多等幾格）。第 4 步常見的結果（12 個裡 7 個）是主力只剩 1–15 HP。也就是說這條線不是算得出來的固定結果，版面一動要重新找。
 - 打完在場外用 Elixir（主力的 PP）和 4 個 Revive（Drake、Wallace 要全隊站著），再喝一瓶藥。
 
 Wallace 的打法（逐回合）：他有四瓶 Full Restore，角色的 HP 低於大約 1/3 就會用（31% 用了、36% 沒用），所以每一隻都要從那條線以上一下打倒：
 - Magaryu：Leaf Storm 打到剩 31 → 他補滿 → Wood Hammer、Wood Hammer。Ningyomen、Shojoran、Umibozu、Onamazu 都是 Wood Hammer 一下（Shojoran、Umibozu 之前各喝一瓶，因為反作用力是對方 HP 的 1/3）。
-- Umibozu 的 Toxic 會讓主力中劇毒（沒有 Full Heal）；喝藥那一回合多等 4 格，它的 Toxic 就沒有命中。
-- Kumoryu（龍/飛行，草系只有 1/4）：喝藥 → Crunch（他補滿）→ Wood Hammer（只打 25）→ Rock Smash 兩下 → 喝藥 → Rock Smash 兩下（期間他又補了一次）→ Crunch 打倒。
+- Umibozu 的 Toxic 會讓主力中劇毒（沒有 Full Heal）；喝藥那一回合多等 4 格，它的 Toxic 就沒有命中（**脆弱點**：8 個時機裡 3 個）。
+- Kumoryu（龍/飛行，草系只有 1/4）：喝藥 → Crunch（他補滿）→ Wood Hammer（只打 25）→ Rock Smash 兩下 → 喝藥 → Rock Smash 兩下（期間他又補了一次）→ Crunch 打倒（**脆弱點**：這個收尾 6 個時機裡 3 個成功，另外 3 個剩 4–11 HP 沒打倒）。
 
 這一段踩到的坑：
 - Victory Road B1F 第一次走時連續遇到兩個訓練家，Crunch 的 PP 用完而全滅（回到 Ever Grande 的寶可夢中心）。改成進 B1F 前先喝藥，`AP_BATTLE_POTION=50` 讓戰鬥中也喝；那兩個訓練家會轉頭，重走時沒有遇到。主力到聯盟時 Crunch 的 PP 是 0，櫃台回血後才滿。
