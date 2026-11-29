@@ -50,6 +50,18 @@ class ApplyReplacementsTest(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.dir)
 
+    def fixture_game(self):
+        """A game tree for check_species_refs --game: the real one by symlink, with FIXTURE_REF's (still
+        vanilla) wild_encounters.json, so the tests keep working as the real maps are migrated."""
+        root, real = os.path.join(self.dir, "game"), ar.GAME
+        for sub in ("", "src", "src/data"):
+            os.makedirs(os.path.join(root, sub))
+            for n in os.listdir(os.path.join(real, sub)):
+                if os.path.join(sub, n) not in ("src", "src/data", "src/data/wild_encounters.json"):
+                    os.symlink(os.path.join(real, sub, n), os.path.join(root, sub, n))
+        shutil.copy(self.wild, os.path.join(root, "src/data/wild_encounters.json"))
+        return root
+
     def table(self, text, name="table.toml"):
         path = os.path.join(self.dir, name)
         with open(path, "w") as f:
@@ -185,12 +197,11 @@ class ApplyReplacementsTest(unittest.TestCase):
         self.assertEqual(sum(by_cat.values()), 0, found[:3])
 
     def test_strict_scope_with_vanilla_left_fails(self):
-        # Reads the real game: Victory Road stays vanilla until its own scope is migrated.
-        # shortcut: needs a still-vanilla map, use a FIXTURE_REF game tree once Victory Road is migrated
+        # Victory Road is still vanilla in the fixture's wild table.
         scope = self.table('[early]\nstrict = true\nwild_maps = ["VictoryRoad_1F"]\nwild_kinds = ["land_mons"]\n',
                            "scope.toml")
         cmd = [sys.executable, "-I", os.path.join(HERE, "check_species_refs.py"), "--strict-scopes", "--summary",
-               "--scope-file", scope]
+               "--scope-file", scope, "--game", self.fixture_game()]
         r = subprocess.run(cmd, capture_output=True, text=True)
         self.assertEqual(r.returncode, 1, r.stdout)
         self.assertIn("strict scopes: early", r.stdout)
@@ -296,11 +307,11 @@ class ApplyReplacementsTest(unittest.TestCase):
     def test_wild_maps_map_kind_takes_one_table(self):
         # "VictoryRoad_B1F:rock_smash_mons" takes that one table, whatever wild_kinds says;
         # Sky Pillar follows wild_kinds and has no fishing table.
-        # shortcut: needs still-vanilla maps (Victory Road is endgame), use a fixture game tree once they are migrated
+        # (the fixture's wild table: both are still vanilla there)
         scope = self.table('[s]\nwild_maps = ["VictoryRoad_B1F:rock_smash_mons", "SkyPillar_1F"]\nwild_kinds = ["fishing_mons"]\n',
                            "scope.toml")
         cmd = [sys.executable, "-I", os.path.join(HERE, "check_species_refs.py"), "--scope", "s", "--json",
-               "--scope-file", scope]
+               "--scope-file", scope, "--game", self.fixture_game()]
         found = json.loads(subprocess.run(cmd, capture_output=True, text=True, check=True).stdout)
         self.assertEqual({f["context"] for f in found}, {"VictoryRoad_B1F:rock_smash_mons"})
         bad = self.table('[s]\nwild_maps = ["Route111:sand_mons"]\n', "bad.toml")
