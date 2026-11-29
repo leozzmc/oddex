@@ -40,6 +40,7 @@ $ODDEX_RUN game/pokeemerald.gba script.txt
 | `shot path.png` | 截圖（240×160） |
 | `save path.ss` / `load path.ss` | 存／讀 savestate（只能用在同一個 ROM 編譯結果） |
 | `include other.txt` | 在這裡執行另一支腳本（路徑相對於目前這支腳本所在的目錄；最多巢狀 8 層）。被引入腳本的 `shot` 也會照常輸出。用來讓回歸腳本共用開頭段落，又不必依賴別支腳本留下的 savestate |
+| `expect-reset` | 接下來的一次遊戲重置是預期中的（片尾最後會 `SoftReset`），不輸出 `ODDEX_RESET`；到腳本結束都沒有重置則照樣輸出 `ODDEX_RESET` 讓檢查失敗 |
 
 KEYS：`A B SELECT START RIGHT LEFT UP DOWN R L`，可用 `+` 組合（例如 `A+B`）。
 

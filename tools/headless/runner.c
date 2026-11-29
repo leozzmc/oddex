@@ -41,17 +41,27 @@ static uint32_t parseKeys(const char* spec) {
 
 // ODDEX_RESET_WATCH names a u32 the game only ever increments (gMain.vblankCounter1); it
 // drops back to 0 only when the game resets, which shows no crash screen.
+// `expect-reset` in a script allows the next one: the credits end in SoftReset(RESET_ALL).
 static uint32_t resetWatch;
 static uint32_t lastCounter;
+static int expectedResets;
+static unsigned long settledAt = 60;
 
 static void checkReset(void) {
 	if (!resetWatch) {
 		return;
 	}
 	uint32_t counter = core->busRead32(core, resetWatch);
-	// Boot clears and re-inits the counter around frame 13, so only watch once it has settled.
-	if (counter < lastCounter && frame > 60) {
-		fprintf(stderr, "ODDEX_RESET game reset at frame %lu (counter %u -> %u)\n", frame, lastCounter, counter);
+	// Boot clears and re-inits the counter around frame 13, so only watch once it has settled
+	// (after power-on and again after an expected reset).
+	if (counter < lastCounter && frame > settledAt) {
+		if (expectedResets) {
+			--expectedResets;
+			settledAt = frame + 60;
+			fprintf(stderr, "game reset at frame %lu, as the script expected\n", frame);
+		} else {
+			fprintf(stderr, "ODDEX_RESET game reset at frame %lu (counter %u -> %u)\n", frame, lastCounter, counter);
+		}
 	}
 	lastCounter = counter;
 }
@@ -145,6 +155,8 @@ static void execute(char* line, int lineno, const char* dir, int depth) {
 		run(parseKeys(argv[1]), atol(argv[2]));
 	} else if (!strcmp(cmd, "shot") && argc == 2) {
 		screenshot(argv[1]);
+	} else if (!strcmp(cmd, "expect-reset") && argc == 1) {
+		++expectedResets;
 	} else if (!strcmp(cmd, "save") && argc == 2) {
 		stateIo(argv[1], 1);
 	} else if (!strcmp(cmd, "load") && argc == 2) {
@@ -230,6 +242,9 @@ int main(int argc, char** argv) {
 	}
 
 	runScript(argv[2], 0);
+	if (resetWatch && expectedResets) {
+		fprintf(stderr, "ODDEX_RESET the script expected a reset that never came\n");
+	}
 	printf("done at frame %lu\n", frame);
 
 	mCoreConfigDeinit(&core->config);
